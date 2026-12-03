@@ -3,63 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>СушиМания 03 — Доставка роллов, пиццы, бургеров и WOK (Бурятия)</title>
-  <meta name="description" content="Официальная служба доставки «СушиМания 03» в Бурятии: Кяхта и Улан-Удэ (с. Сотниково). Вкусные роллы, пицца, сытные комбо, бургеры и WOK. Подарки от шефа от 1500 ₽!">
+  <title>СушиМания 03 — Доставка роллов, пиццы, бургеров и WOK</title>
+  <meta name="description" content="Служба доставки «СушиМания 03» в Бурятии: г. Кяхта и г. Улан-Удэ (с. Сотниково). Роллы, сеты, пицца, бургеры и WOK.">
   <meta name="theme-color" content="#FFFFFF">
 
-  <!-- Favicon (Official Sushimania 03 Logo) -->
-  <link rel="icon" type="image/jpeg" href="assets/logos/sushimania03_logo_square_1080.jpg">
-  <link rel="apple-touch-icon" href="assets/logos/sushimania03_logo_square_1080.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/logos/logo-minimal.jpg">
+  <link rel="apple-touch-icon" href="assets/logos/logo-minimal.jpg">
 
-  <!-- Open Graph / Social Sharing (VK, Telegram, WhatsApp) -->
-  <meta property="og:title" content="СушиМания 03 — Сеть доставки еды по Бурятии">
-  <meta property="og:description" content="Сеты, роллы, пицца, бургеры и WOK в Кяхте и Улан-Удэ (с. Сотниково). Бесплатная доставка и подарки!">
-  <meta property="og:image" content="assets/logos/sushimania03_vk_cover_1920x768.jpg">
+  <meta property="og:title" content="СушиМания 03 — Доставка еды в Бурятии">
+  <meta property="og:description" content="Сеты, роллы, пицца, бургеры и WOK в Кяхте и Улан-Удэ (с. Сотниково).">
+  <meta property="og:image" content="assets/images/hero-minimal.jpg">
   <meta property="og:type" content="website">
 
-  <!-- Google Fonts: Montserrat (Heading & Logo), Inter (Readable UI), JetBrains Mono (Numbers & Prices) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           colors: {
-            brand: {
-              red: '#E5252D',        // Фирменный красный логотипа
-              redDark: '#C61A22',
-              redLight: '#FEE2E2',
-              orange: '#FF5722',     // Теплый сочный оранжевый
-              orangeHover: '#F4511E',
-              orangeLight: '#FFF3E0',
-              dark: '#0F172A',       // Глубокий строгий графит для текста
-              slate: '#1E293B',
-              muted: '#64748B',
-              border: '#E2E8F0',     // Чистые строгие светлые границы
-              borderLight: '#F1F5F9',
-              bgLight: '#F8FAFC',    // Основной светлый фон
-              cardBg: '#FFFFFF',     // Белоснежная карточка
-              surface: '#F1F5F9'
-            }
+            ink: '#111827',
+            muted: '#6B7280',
+            subtle: '#9CA3AF',
+            pill: '#F3F4F6',
+            pillHover: '#E5E7EB',
+            accent: '#D62828',
+            accentHover: '#B81D1D'
           },
           fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-            heading: ['Montserrat', 'Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace']
-          },
-          boxShadow: {
-            'subtle': '0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05)',
-            'card': '0 4px 12px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -2px rgba(15, 23, 42, 0.04)',
-            'card-hover': '0 16px 32px -8px rgba(15, 23, 42, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.05)',
-            'brand-red': '0 8px 24px -4px rgba(229, 37, 45, 0.35)',
-            'brand-orange': '0 8px 24px -4px rgba(255, 87, 34, 0.35)',
-            'drawer': '-8px 0 32px 0 rgba(15, 23, 42, 0.18)',
-            'bottom-bar': '0 -4px 20px rgba(15, 23, 42, 0.08)'
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
           }
         }
       }
@@ -67,978 +42,531 @@
   </script>
 
   <style>
-    /* Clean custom scrollbar */
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #F8FAFC;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #CBD5E1;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #94A3B8;
-    }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    html, body {
+      overflow-x: clip;
+      background-color: #FFFFFF;
+      color: #111827;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* Glass Navbar (Clean Light Minimalist) */
-    .glass-header {
-      background: rgba(250, 248, 245, 0.94);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .page-view { display: none; }
+    .page-view.active-view { display: block; }
+
+    .cat-pill {
+      background: #F3F4F6;
+      color: #111827;
+    }
+    .cat-pill:hover {
+      background: #E5E7EB;
+    }
+    .cat-pill.active {
+      background: #111827;
+      color: #FFFFFF;
     }
 
-        /* Mobile & Safe Area Ergonomics */
-    :root {
-      --sat: env(safe-area-inset-top);
-      --sab: env(safe-area-inset-bottom);
-    }
-    body {
-      -webkit-tap-highlight-color: transparent;
-      touch-action: manipulation;
-    }
-    /* Prevent iOS Safari auto-zoom on input focus */
-    @media (max-width: 768px) {
+    @media (max-width: 640px) {
       input, select, textarea {
         font-size: 16px !important;
       }
     }
-    .safe-pb {
-      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
-    }
-    .safe-pt {
-      padding-top: max(0.5rem, env(safe-area-inset-top));
-    }
-    /* Smooth momentum scrolling */
-    .smooth-touch-scroll {
-      -webkit-overflow-scrolling: touch;
-    }
-
-    /* Tactile physics for food tiles */
-    .card-tap {
-      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .card-tap:hover {
-      transform: translateY(-4px);
-    }
-    .card-tap:active {
-      transform: scale(0.98) translateY(0);
-    }
-
-    /* Category pill active state */
-    .category-pill.active {
-      background: #E5252D;
-      color: #FFFFFF;
-      box-shadow: 0 2px 8px -1px rgba(229, 37, 45, 0.35);
-      border-color: transparent;
-      font-weight: 700;
-    }
-
-    /* Top Desktop Nav link active */
-    .desktop-nav-link.active {
-      color: #E5252D;
-      background: #FEE2E2;
-      font-weight: 700;
-    }
-
-    /* Page View Transitions */
-    .page-view {
-      transition: opacity 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .page-view.hidden-view {
-      display: none;
-      opacity: 0;
-      transform: translateY(8px);
-    }
-    .page-view.active-view {
-      display: block;
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Stories snap scroll */
-    .stories-track {
-      scroll-snap-type: x mandatory;
-      scroll-padding: 1rem;
-    }
-    .story-card {
-      scroll-snap-align: start;
-      flex-shrink: 0;
-    }
   </style>
 </head>
 
-<body class="bg-[#FAF8F5] text-brand-dark font-sans min-h-screen flex flex-col selection:bg-brand-red selection:text-white">
+<body class="bg-white text-ink font-sans min-h-screen flex flex-col selection:bg-accent selection:text-white">
 
-  <!-- ======================================================== -->
-  <!-- 2. STICKY HEADER (Light, Strict, Elegant)                -->
-  <!-- ======================================================== -->
-  <header class="sticky top-0 z-40 glass-header border-b border-brand-border shadow-subtle transition-all">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-14 sm:h-20 gap-2 sm:gap-4">
-        
-        <!-- Left: Logo & Branch Picker -->
-        <div class="flex items-center gap-3 sm:gap-4 shrink-0">
-          <!-- Logo -->
-          <a href="#/home" onclick="navigateTo('home')" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full overflow-hidden border-2 border-brand-red shadow-sm group-hover:scale-105 transition-transform duration-200 shrink-0 bg-white">
-              <img src="assets/logos/sushimania03_logo_square_1080.jpg" alt="СушиМания 03 Логотип" class="w-full h-full object-cover">
-            </div>
-            <div class="flex flex-col">
-              <div class="flex items-center gap-1.5 leading-none">
-                <span class="font-heading font-black text-lg sm:text-2xl tracking-tight text-brand-dark uppercase">
-                  СУШИ<span class="text-brand-red">МАНИЯ</span>
-                </span>
-                <span class="font-mono text-[10px] uppercase font-bold px-1.5 py-0.5 rounded bg-brand-red text-white shadow-xs">
-                  03
-                </span>
-              </div>
-              <span class="text-[11px] text-brand-muted font-medium tracking-tight mt-0.5 hidden xs:inline">
-                Служба доставки в Бурятии
-              </span>
-            </div>
-          </a>
+  <!-- HEADER (Clean White, 64px, Centered Logo like sushi03.ru) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-[960px] mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
 
-          <!-- City/Branch Selector Pill -->
-          <button onclick="openBranchModal()" class="flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 border border-slate-200 text-xs font-semibold text-brand-dark transition-all shrink-0 shadow-xs group" title="Сменить город или филиал">
-            <svg class="w-3.5 h-3.5 text-brand-red group-hover:scale-110 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span id="headerCityName" class="font-bold whitespace-nowrap">г. Кяхта</span>
-            <svg class="w-3 h-3 text-slate-400 group-hover:text-brand-dark transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M6 9l6 6 6-6"/>
-            </svg>
-          </button>
-        </div>
+      <!-- Left: Hamburger + Quick Links -->
+      <div class="flex items-center gap-3 sm:gap-5 flex-1">
+        <button onclick="openNavSheet()" class="w-9 h-9 -ml-1.5 rounded-full hover:bg-pill flex items-center justify-center text-ink transition-colors" aria-label="Меню">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
 
-        <!-- Middle: Delivery Mode & Address (Desktop) -->
-        <div class="hidden xl:flex items-center gap-3 bg-slate-100/90 px-3 py-1.5 rounded-2xl border border-slate-200 text-xs shrink-0">
-          <div class="flex items-center gap-1 bg-white p-1 rounded-xl border border-slate-200 shadow-xs font-medium text-[11px]">
-            <button id="headerTabDelivery" onclick="setHeaderDeliveryMode('delivery')" class="px-2.5 py-1 rounded-lg font-bold bg-brand-red text-white transition-all whitespace-nowrap shadow-xs">
-              Доставка
-            </button>
-            <button id="headerTabPickup" onclick="setHeaderDeliveryMode('pickup')" class="px-2.5 py-1 rounded-lg font-medium text-slate-600 hover:text-brand-dark transition-all whitespace-nowrap">
-              Самовывоз
-            </button>
-          </div>
-          <div id="headerAddressText" class="text-slate-700 font-medium truncate max-w-[220px] cursor-pointer hover:text-brand-red transition-colors" onclick="cart.openDrawer()" title="Нажмите для настройки адреса">
-            г. Кяхта, ул. Ленина, 52
-          </div>
-        </div>
-
-        <!-- Desktop Navigation Tabs -->
-        <nav class="hidden lg:flex items-center gap-1 font-semibold text-xs shrink-0">
-          <button onclick="navigateTo('home')" data-nav="home" class="desktop-nav-link active px-3.5 py-2 rounded-xl text-slate-700 hover:text-brand-red hover:bg-slate-100 transition-all">
-            Главная
-          </button>
-          <button onclick="navigateTo('menu')" data-nav="menu" class="desktop-nav-link px-3.5 py-2 rounded-xl text-slate-700 hover:text-brand-red hover:bg-slate-100 transition-all">
-            Меню
-          </button>
-          <button onclick="navigateTo('delivery')" data-nav="delivery" class="desktop-nav-link px-3.5 py-2 rounded-xl text-slate-700 hover:text-brand-red hover:bg-slate-100 transition-all">
-            Доставка
-          </button>
-          <button onclick="navigateTo('promos')" data-nav="promos" class="desktop-nav-link px-3.5 py-2 rounded-xl text-slate-700 hover:text-brand-red hover:bg-slate-100 transition-all">
-            Акции
-          </button>
-          <button onclick="navigateTo('contacts')" data-nav="contacts" class="desktop-nav-link px-3.5 py-2 rounded-xl text-slate-700 hover:text-brand-red hover:bg-slate-100 transition-all">
-            Филиалы
-          </button>
-        </nav>
-
-        <!-- Right Header Actions (Phone Pill + Cart Button) -->
-        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-          <!-- Direct Phone Call Button -->
-          <a id="headerPhoneLink" href="tel:+79244527272" title="Позвонить оператору филиала" class="shrink-0 flex items-center gap-2 px-3 py-2 sm:py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 shadow-xs hover:border-brand-red/50 transition-all whitespace-nowrap group">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
-            <svg class="w-4 h-4 text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <span id="headerPhoneText" class="hidden sm:inline font-mono font-bold text-xs text-slate-800 group-hover:text-brand-red transition-colors whitespace-nowrap">
-              +7 (924) 452-72-72
-            </span>
-          </a>
-
-          <!-- Cart Drawer Button -->
-          <button id="openCartBtn" onclick="cart.openDrawer()" class="shrink-0 relative flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-redDark hover:to-brand-orangeHover text-white font-bold text-xs sm:text-sm shadow-brand-red active:scale-95 transition-all whitespace-nowrap">
-            <div class="relative">
-              <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
-                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
-                <line x1="3" y1="6" x2="21" y2="6"/>
-                <path d="M16 10a4 4 0 0 1-8 0"/>
-              </svg>
-              <!-- Cart Badge -->
-              <span id="cartBadgeCount" class="hidden absolute -top-2.5 -right-2.5 bg-white text-brand-red font-mono font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center shadow-md transition-transform duration-200 border border-brand-red/20">
-                0
-              </span>
-            </div>
-            <span class="hidden xs:inline whitespace-nowrap">Корзина</span>
-            <span id="cartHeaderSum" class="bg-black/20 px-2 py-0.5 rounded-md font-mono font-bold text-[11px] sm:text-xs whitespace-nowrap">
-              0 ₽
-            </span>
-          </button>
-        </div>
-
+        <button onclick="navigateTo('delivery')" class="hidden md:inline-block text-xs font-medium text-muted hover:text-ink transition-colors">
+          Доставка
+        </button>
+        <button onclick="navigateTo('contacts')" class="hidden md:inline-block text-xs font-medium text-muted hover:text-ink transition-colors">
+          Филиалы
+        </button>
       </div>
 
-      <!-- Mobile Subheader Address Strip with clickable branch picker -->
-      <div class="md:hidden flex items-center justify-between py-1 border-t border-slate-200/80 text-[10px] sm:text-[11px] font-mono">
-        <button onclick="openBranchModal()" class="flex items-center gap-1.5 text-slate-700 hover:text-brand-red truncate max-w-[68%] text-left font-medium">
-          <svg class="w-3.5 h-3.5 text-brand-red shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-          <span id="mobileSubheaderAddress" class="truncate font-semibold text-slate-900">г. Кяхта, ул. Ленина, 52</span>
-          <span class="text-brand-red text-[8px] shrink-0">▼</span>
-        </button>
-        <div class="flex items-center gap-1.5 text-emerald-700 font-semibold shrink-0">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span id="mobileWorkHours">10:00–22:00</span>
+      <!-- Center: Brand Logo -->
+      <a href="#/home" onclick="navigateTo('home')" class="flex items-center gap-2.5 shrink-0">
+        <img src="assets/logos/logo-minimal.jpg" alt="СушиМания 03" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover border border-gray-100">
+        <div class="flex flex-col leading-[0.95] tracking-tight">
+          <span class="font-extrabold text-[13px] sm:text-[15px] text-ink uppercase">СУШИ<span class="text-accent">&bull;</span></span>
+          <span class="font-extrabold text-[13px] sm:text-[15px] text-ink uppercase">МАНИЯ <span class="text-muted font-bold text-[10px] sm:text-[11px]">03</span></span>
         </div>
+      </a>
+
+      <!-- Right: Phone & Cart -->
+      <div class="flex items-center justify-end gap-2 flex-1">
+        <a id="headerPhoneLink" href="tel:+79244527272" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pill hover:bg-pillHover text-xs font-medium text-ink transition-colors tabular-nums">
+          <span id="headerPhoneText">+7 (924) 452-72-72</span>
+        </a>
+
+        <button id="openCartBtn" onclick="cart.openDrawer()" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-pill hover:bg-pillHover text-ink text-xs font-semibold transition-colors whitespace-nowrap shrink-0">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span id="cartHeaderSum" class="tabular-nums whitespace-nowrap">0 ₽</span>
+          <span id="cartBadgeCount" class="hidden absolute -top-1 -right-1 bg-accent text-white font-bold text-[10px] min-w-[18px] h-[18px] px-1 rounded-full flex items-center justify-center">0</span>
+        </button>
       </div>
 
     </div>
   </header>
 
-  <!-- ======================================================== -->
-  <!-- 3. PAGE 1: HOME PAGE VIEW (Default)                      -->
-  <!-- ======================================================== -->
-  <main id="view-home" class="page-view active-view pb-24 md:pb-12">
+  <!-- PAGE 1: HOME & MENU -->
+  <main id="view-home" class="page-view active-view pb-28 sm:pb-16">
+    <div class="max-w-[960px] mx-auto px-3 sm:px-5 pt-4 sm:pt-6 space-y-5 sm:space-y-7">
 
-    <!-- 3.1 HERO BANNER (Featuring Official Cover & Branding) -->
-    <section class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-4">
-      <div class="relative rounded-3xl overflow-hidden shadow-card border border-slate-200/90 bg-white">
-        <!-- Background Banner Image with Clean Overlay -->
-        <div class="relative h-52 sm:h-80 md:h-96 w-full overflow-hidden bg-slate-900">
-          <img src="assets/logos/sushimania03_vk_cover_1920x768.jpg" alt="СушиМания 03 Баннер" class="w-full h-full object-cover opacity-90 hover:scale-102 transition-transform duration-700">
-          <!-- Gradient scrim for text readability -->
-          <div class="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-950/60 to-transparent flex items-center">
-            <div class="p-6 sm:p-10 md:p-12 max-w-2xl text-white space-y-3 sm:space-y-4">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/90 text-white font-mono font-bold text-xs uppercase tracking-wider backdrop-blur-md">
-                <span>Служба доставки • Республика Бурятия</span>
-              </div>
-              <h1 class="font-heading font-black text-xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-tight">
-                Доставка роллов, пиццы, бургеров и WOK
-              </h1>
-              <p class="text-sm sm:text-base text-slate-200 font-medium max-w-lg leading-relaxed">
-                Свежайший охлажденный лосось, хрустящая пицца из печи и сытные китайские воки с быстрой доставкой до вашей двери.
-              </p>
-              <div class="flex items-center gap-3 pt-2 flex-wrap">
-                <button onclick="navigateTo('menu')" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold text-xs sm:text-sm shadow-brand-red transition-all flex items-center gap-2">
-                  <span>Перейти в меню</span>
-                  <span>&rarr;</span>
-                </button>
-                <button onclick="openBranchModal()" class="px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl bg-white/20 hover:bg-white/30 backdrop-blur-md text-white font-semibold text-xs sm:text-sm border border-white/30 transition-all flex items-center gap-2">
-                  <span id="heroBranchBtnText">Филиал: г. Кяхта</span>
-                  <span class="text-xs">▼</span>
-                </button>
-              </div>
+      <!-- HERO BANNER (Clean rounded-2xl photo + soft light/dark readable composition) -->
+      <section class="relative rounded-2xl overflow-hidden bg-pill h-56 sm:h-72 md:h-80">
+        <img src="assets/images/hero-minimal.jpg" alt="СушиМания 03" class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/75 to-transparent sm:via-white/60 flex items-center">
+          <div class="p-5 sm:p-8 md:p-10 max-w-md space-y-2.5 sm:space-y-3">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/90 border border-gray-200 text-[11px] font-medium text-muted">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+              <span id="heroBranchPill">г. Кяхта · 10:00–22:00</span>
             </div>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-ink leading-[1.1]">
+              вкус, к которому возвращаются
+            </h1>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Роллы из охлаждённого лосося, горячая пицца, бургеры и WOK с доставкой до двери.
+            </p>
           </div>
         </div>
+      </section>
 
-        <!-- Quick Value Props Strip Under Hero (Clean White Surface) -->
-        <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-slate-100 bg-white border-t border-slate-100 py-2 sm:py-3.5 px-2 sm:px-4 text-[11px] sm:text-xs">
-          <div class="flex items-center gap-3 px-2 py-1">
-            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div>
-              <div class="font-bold text-slate-900">30–50 минут</div>
-              <div class="text-[11px] text-slate-500">Быстрая доставка</div>
-            </div>
+      <!-- DELIVERY / PICKUP TOGGLE + ADDRESS BAR (sushi03.ru signature control row) -->
+      <section class="space-y-2.5">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+          <!-- 50/50 Pill Toggle -->
+          <div class="sm:col-span-5 grid grid-cols-2 p-1 rounded-full bg-pill">
+            <button id="headerTabDelivery" onclick="setHeaderDeliveryMode('delivery')" class="py-2 rounded-full bg-ink text-white text-xs font-semibold transition-all">
+              Доставка
+            </button>
+            <button id="headerTabPickup" onclick="setHeaderDeliveryMode('pickup')" class="py-2 rounded-full text-muted hover:text-ink text-xs font-medium transition-all">
+              Самовывоз
+            </button>
           </div>
-          <div class="flex items-center gap-3 px-2 py-1">
-            <div class="w-9 h-9 rounded-xl bg-red-50 text-brand-red flex items-center justify-center shrink-0">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
-            </div>
-            <div>
-              <div class="font-bold text-slate-900">Подарки от 1500 ₽</div>
-              <div class="text-[11px] text-slate-500">Ролл или пицца бесплатно</div>
-            </div>
-          </div>
-          <div class="flex items-center gap-3 px-2 py-1">
-            <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
-            </div>
-            <div>
-              <div class="font-bold text-slate-900">Скидка 15%</div>
-              <div class="text-[11px] text-slate-500">В День Рождения</div>
-            </div>
-          </div>
-          <div class="flex items-center gap-3 px-2 py-1">
-            <div class="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </div>
-            <div>
-              <div id="heroFreeDeliveryTerms" class="font-bold text-slate-900">Бесплатно от 1 000 ₽</div>
-              <div class="text-[11px] text-slate-500">По выбранному городу</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      </div>
-    </section>
 
-        <!-- 3.2 STORIES / PROMO OFFERS GRID -->
-    <section id="promoOffersSection" class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-5 scroll-mt-24">
-      <div class="flex items-center justify-between mb-3.5">
-        <h2 class="font-heading font-black text-sm sm:text-base text-slate-900 uppercase tracking-tight flex items-center gap-2">
-          <span class="w-1.5 h-4.5 rounded-full bg-brand-red inline-block"></span>
-          Акции и бонусы сети
-        </h2>
-        <span class="font-mono text-[11px] text-slate-400 hidden sm:inline">Действуют во всех филиалах</span>
-      </div>
-
-      <!-- 4-Card Responsive: Smooth Swipe on Mobile / 4 Columns on Desktop -->
-      <div class="flex lg:grid lg:grid-cols-4 gap-3 sm:gap-4 overflow-x-auto lg:overflow-visible no-scrollbar pb-2 lg:pb-0 snap-x snap-mandatory">
-        
-        <!-- Promo 1: Tempura Roll Gift -->
-        <div onclick="openStoryModal('gift1500')" class="snap-start w-[78vw] max-w-[275px] sm:w-[300px] lg:w-auto shrink-0 lg:shrink rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-rose-50/90 via-white to-orange-50/40 border border-rose-200/80 hover:border-brand-red shadow-[0_2px_10px_rgba(229,37,45,0.04)] hover:shadow-[0_10px_25px_rgba(229,37,45,0.12)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between min-h-[160px] group">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-[10px] font-mono font-bold bg-brand-red text-white px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs flex items-center gap-1.5">
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 8v13m0-13V4a2 2 0 112 2h-2zm0 0V4a2 2 0 10-2 2h2m-7 4h14a2 2 0 012 2v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7a2 2 0 012-2z"/></svg>
-              Подарок
+          <!-- Branch / Address Pill Trigger -->
+          <button onclick="openBranchModal()" class="sm:col-span-7 px-4 py-2.5 rounded-full bg-pill hover:bg-pillHover flex items-center justify-between gap-2 text-xs transition-colors text-left">
+            <span class="flex items-center gap-2 min-w-0">
+              <svg class="w-4 h-4 text-muted shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span id="headerAddressBarText" class="font-medium text-ink truncate">г. Кяхта, ул. Ленина, 52</span>
             </span>
-            <span class="text-xs font-mono font-extrabold text-brand-red bg-rose-50 px-2.5 py-0.5 rounded-full border border-rose-200 shadow-2xs">от 1 500 ₽</span>
-          </div>
-          <div class="my-2.5">
-            <div class="font-heading font-black text-sm sm:text-base text-slate-900 group-hover:text-brand-red transition-colors leading-snug">Ролл «Темпура»</div>
-            <div class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">Фирменный хрустящий ролл бесплатно к каждому заказу от 1 500 ₽</div>
-          </div>
-          <div class="text-xs font-mono font-bold text-brand-red flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-            <span>Условия акции</span> <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Promo 2: Free Mini Pizza Gift -->
-        <div onclick="openStoryModal('gift3000')" class="snap-start w-[78vw] max-w-[275px] sm:w-[300px] lg:w-auto shrink-0 lg:shrink rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-amber-50/90 via-white to-yellow-50/40 border border-amber-200/80 hover:border-amber-500 shadow-[0_2px_10px_rgba(245,158,11,0.04)] hover:shadow-[0_10px_25px_rgba(245,158,11,0.12)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between min-h-[160px] group">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-[10px] font-mono font-bold bg-amber-500 text-white px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs flex items-center gap-1.5">
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
-              Супер-бонус
-            </span>
-            <span class="text-xs font-mono font-extrabold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200 shadow-2xs">от 3 000 ₽</span>
-          </div>
-          <div class="my-2.5">
-            <div class="font-heading font-black text-sm sm:text-base text-slate-900 group-hover:text-amber-600 transition-colors leading-snug">Мини-пицца в подарок</div>
-            <div class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">Свежеиспеченная пицца «Сырный Цыпленок» бесплатно к большим заказам</div>
-          </div>
-          <div class="text-xs font-mono font-bold text-amber-600 flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-            <span>Условия акции</span> <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Promo 3: Birthday Discount -->
-        <div onclick="openStoryModal('birthday')" class="snap-start w-[78vw] max-w-[275px] sm:w-[300px] lg:w-auto shrink-0 lg:shrink rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-purple-50/90 via-white to-pink-50/40 border border-purple-200/80 hover:border-purple-500 shadow-[0_2px_10px_rgba(147,51,234,0.04)] hover:shadow-[0_10px_25px_rgba(147,51,234,0.12)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between min-h-[160px] group">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-[10px] font-mono font-bold bg-purple-600 text-white px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs flex items-center gap-1.5">
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
-              Скидка
-            </span>
-            <span class="text-xs font-mono font-extrabold text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-full border border-purple-200 shadow-2xs">-15%</span>
-          </div>
-          <div class="my-2.5">
-            <div class="font-heading font-black text-sm sm:text-base text-slate-900 group-hover:text-purple-600 transition-colors leading-snug">День Рождения</div>
-            <div class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">Скидка 15% на всё меню! Действует за 3 дня до и 3 дня после праздника</div>
-          </div>
-          <div class="text-xs font-mono font-bold text-purple-600 flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-            <span>Условия скидки</span> <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Promo 4: Free Fast Delivery -->
-        <div onclick="navigateTo('delivery')" class="snap-start w-[78vw] max-w-[275px] sm:w-[300px] lg:w-auto shrink-0 lg:shrink rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-emerald-50/90 via-white to-teal-50/40 border border-emerald-200/80 hover:border-emerald-500 shadow-[0_2px_10px_rgba(16,185,129,0.04)] hover:shadow-[0_10px_25px_rgba(16,185,129,0.12)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between min-h-[160px] group">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-[10px] font-mono font-bold bg-emerald-600 text-white px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs flex items-center gap-1.5">
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-              Доставка 0 ₽
-            </span>
-            <span class="text-xs font-mono font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200 shadow-2xs">Бесплатно</span>
-          </div>
-          <div class="my-2.5">
-            <div class="font-heading font-black text-sm sm:text-base text-slate-900 group-hover:text-emerald-600 transition-colors leading-snug">Быстрая доставка</div>
-            <div id="storyDeliveryThreshold" class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">От 1 000 ₽ в Кяхте и от 1 200 ₽ в Сотниково</div>
-          </div>
-          <div class="text-xs font-mono font-bold text-emerald-600 flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-            <span>Тарифы и зоны</span> <span>&rarr;</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 3.3 STICKY CATEGORIES BAR & LIVE SEARCH -->
-    <section id="stickyCategories" class="sticky top-[86px] sm:top-20 z-30 bg-white/95 backdrop-blur-md border-y border-slate-200 shadow-xs py-2 sm:py-3 px-3 sm:px-6 lg:px-8 transition-all">
-      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-        
-        <!-- Category Buttons Scrollable -->
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
-          <button onclick="filterCategory('all')" data-cat="all" class="category-pill active shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Все блюда
-          </button>
-          <button onclick="filterCategory('sets')" data-cat="sets" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Сеты
-          </button>
-        <button onclick="filterCategory('combo')" data-cat="combo" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">Комбо</button>
-          <button onclick="filterCategory('rolls')" data-cat="rolls" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Роллы
-          </button>
-          <button onclick="filterCategory('pizza')" data-cat="pizza" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Пицца
-          </button>
-          <button onclick="filterCategory('burgers')" data-cat="burgers" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Бургеры
-          </button>
-          <button onclick="filterCategory('wok')" data-cat="wok" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            WOK & Горячее
-          </button>
-          <button onclick="filterCategory('snacks')" data-cat="snacks" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Закуски
-          </button>
-          <button onclick="filterCategory('drinks')" data-cat="drinks" class="category-pill shrink-0 px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold hover:border-brand-red transition-all">
-            Напитки
+            <span class="text-muted shrink-0 text-xs">&rsaquo;</span>
           </button>
         </div>
 
-        <!-- Search Input -->
-        <div class="relative shrink-0 sm:w-64">
-          <input type="text" id="menuSearchInput" oninput="handleMenuSearch(this.value)" placeholder="Поиск роллов, пиццы..." class="w-full pl-9 pr-8 py-2 rounded-xl bg-slate-100 border border-slate-200 text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-brand-red focus:bg-white transition-all">
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-sm">
-            &times;
-          </button>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 3.4 PRODUCTS GRID (Clean, Crisp Light Cards) -->
-    <section class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6">
-      
-      <!-- Category Heading & Count -->
-      <div class="flex items-center justify-between mb-4">
-        <h2 id="activeCategoryHeading" class="font-heading font-black text-xl text-slate-900 uppercase tracking-tight">
-          Все блюда меню
-        </h2>
-        <span id="productsCounterText" class="font-mono text-xs text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg border border-slate-200">
-          Загрузка...
-        </span>
-      </div>
-
-      <!-- Grid Container -->
-      <div id="productsGrid" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-2.5 sm:gap-5 lg:gap-6">
-        <!-- Rendered dynamically by JavaScript -->
-      </div>
-
-      <!-- Empty Search Fallback -->
-      <div id="emptySearchNotice" class="hidden text-center py-16 space-y-3">
-        <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-        <div class="font-heading font-bold text-lg text-slate-800">Блюда не найдены</div>
-        <p class="text-xs text-slate-500 max-w-sm mx-auto">Попробуйте изменить поисковый запрос или сбросить фильтр категорий.</p>
-        <button onclick="clearSearch()" class="px-4 py-2 rounded-xl bg-brand-red text-white text-xs font-bold shadow-xs">
-          Сбросить поиск
+        <!-- Loyalty / Gift Banner (warm soft accent like sushi03.ru) -->
+        <button onclick="openStoryModal('gift1500')" class="w-full px-4 py-3 rounded-2xl bg-[#FFF6D6] hover:bg-[#FFEFB8] flex items-center justify-between gap-3 text-left transition-colors">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center shrink-0 text-accent font-bold text-sm">%</div>
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold text-ink truncate">Подарки к заказам от 1 500 ₽ и скидка 15%</div>
+              <div id="storyDeliveryThreshold" class="text-[11px] text-muted truncate">Бесплатная доставка от 1 000 ₽ в Кяхте и от 1 200 ₽ в Сотниково</div>
+            </div>
+          </div>
+          <span class="text-ink font-semibold text-sm shrink-0">&rsaquo;</span>
         </button>
-      </div>
-    </section>
+      </section>
 
+      <!-- SPECIAL OFFERS: 4 Vertical 3:4 Story Photo Cards (sushi03.ru style) -->
+      <section id="promoOffersSection" class="scroll-mt-20">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-lg sm:text-xl font-bold tracking-tight text-ink">Спецпредложения</h2>
+        </div>
+
+        <div class="flex sm:grid sm:grid-cols-4 gap-3 overflow-x-auto sm:overflow-visible no-scrollbar pb-1 snap-x snap-mandatory">
+          <div onclick="openStoryModal('gift1500')" class="snap-start w-[42vw] max-w-[175px] sm:w-auto sm:max-w-none shrink-0 relative aspect-[3/4] rounded-2xl overflow-hidden bg-pill cursor-pointer group">
+            <img src="assets/images/tempura-caesar.jpg" alt="Ролл Темпура в подарок" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent p-3.5 flex flex-col justify-between">
+              <span class="self-start px-2 py-0.5 rounded-full bg-white/90 text-ink text-[10px] font-semibold">от 1 500 ₽</span>
+              <div class="text-white">
+                <div class="font-bold text-sm leading-tight">Ролл «Темпура»</div>
+                <div class="text-[11px] text-white/80 mt-0.5">В подарок</div>
+              </div>
+            </div>
+          </div>
+
+          <div onclick="openStoryModal('gift3000')" class="snap-start w-[42vw] max-w-[175px] sm:w-auto sm:max-w-none shrink-0 relative aspect-[3/4] rounded-2xl overflow-hidden bg-pill cursor-pointer group">
+            <img src="assets/images/pizza-pepperoni.jpg" alt="Мини-пицца в подарок" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent p-3.5 flex flex-col justify-between">
+              <span class="self-start px-2 py-0.5 rounded-full bg-white/90 text-ink text-[10px] font-semibold">от 3 000 ₽</span>
+              <div class="text-white">
+                <div class="font-bold text-sm leading-tight">Мини-пицца</div>
+                <div class="text-[11px] text-white/80 mt-0.5">Бесплатно</div>
+              </div>
+            </div>
+          </div>
+
+          <div onclick="openStoryModal('birthday')" class="snap-start w-[42vw] max-w-[175px] sm:w-auto sm:max-w-none shrink-0 relative aspect-[3/4] rounded-2xl overflow-hidden bg-pill cursor-pointer group">
+            <img src="assets/images/sushi-set.jpg" alt="Скидка в День Рождения" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent p-3.5 flex flex-col justify-between">
+              <span class="self-start px-2 py-0.5 rounded-full bg-accent text-white text-[10px] font-semibold">-15%</span>
+              <div class="text-white">
+                <div class="font-bold text-sm leading-tight">День Рождения</div>
+                <div class="text-[11px] text-white/80 mt-0.5">±3 дня от даты</div>
+              </div>
+            </div>
+          </div>
+
+          <div onclick="navigateTo('delivery')" class="snap-start w-[42vw] max-w-[175px] sm:w-auto sm:max-w-none shrink-0 relative aspect-[3/4] rounded-2xl overflow-hidden bg-pill cursor-pointer group">
+            <img src="assets/images/philadelphia.jpg" alt="Бесплатная доставка" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent p-3.5 flex flex-col justify-between">
+              <span class="self-start px-2 py-0.5 rounded-full bg-white/90 text-ink text-[10px] font-semibold">0 ₽</span>
+              <div class="text-white">
+                <div class="font-bold text-sm leading-tight">Доставка</div>
+                <div class="text-[11px] text-white/80 mt-0.5">От 30 минут</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STICKY CATEGORY PILLS + SEARCH -->
+      <section id="stickyCategories" class="sticky top-16 z-30 bg-white/95 backdrop-blur-md py-3 -mx-3 px-3 sm:-mx-5 sm:px-5 border-b border-gray-100">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+            <button onclick="filterCategory('all')" data-cat="all" class="cat-pill active shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Все</button>
+            <button onclick="filterCategory('sets')" data-cat="sets" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Сеты</button>
+            <button onclick="filterCategory('combo')" data-cat="combo" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Комбо</button>
+            <button onclick="filterCategory('rolls')" data-cat="rolls" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Роллы</button>
+            <button onclick="filterCategory('pizza')" data-cat="pizza" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Пицца</button>
+            <button onclick="filterCategory('burgers')" data-cat="burgers" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Бургеры</button>
+            <button onclick="filterCategory('wok')" data-cat="wok" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">WOK</button>
+            <button onclick="filterCategory('snacks')" data-cat="snacks" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Закуски</button>
+            <button onclick="filterCategory('drinks')" data-cat="drinks" class="cat-pill shrink-0 px-3.5 h-9 rounded-full text-xs font-medium transition-colors">Напитки</button>
+          </div>
+
+          <div class="relative shrink-0 sm:w-52">
+            <input type="text" id="menuSearchInput" oninput="handleMenuSearch(this.value)" placeholder="Поиск..." class="w-full pl-8 pr-7 h-9 rounded-full bg-pill text-xs text-ink placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-ink/15 focus:bg-white transition-all">
+            <svg class="w-3.5 h-3.5 text-muted absolute left-3 top-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-2 text-muted hover:text-ink text-base leading-none">&times;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MENU GRID (Borderless Flat Cards, 1:1 Square Images, Pill CTAs) -->
+      <section class="pt-1">
+        <div class="flex items-baseline justify-between mb-4">
+          <h2 id="activeCategoryHeading" class="text-xl sm:text-2xl font-bold tracking-tight text-ink">Меню</h2>
+          <span id="productsCounterText" class="text-xs text-muted tabular-nums">50 блюд</span>
+        </div>
+
+        <div id="productsGrid" class="grid grid-cols-2 md:grid-cols-3 gap-x-3 gap-y-6 sm:gap-x-5 sm:gap-y-8"></div>
+
+        <div id="emptySearchNotice" class="hidden text-center py-14 space-y-3 bg-pill rounded-2xl">
+          <div class="font-semibold text-sm text-ink">Блюда не найдены</div>
+          <p class="text-xs text-muted">Попробуйте изменить запрос или сбросить фильтр.</p>
+          <button onclick="clearSearch()" class="px-4 py-2 rounded-full bg-ink text-white text-xs font-medium">Сбросить</button>
+        </div>
+      </section>
+
+    </div>
   </main>
 
-  <!-- ======================================================== -->
-  <!-- 4. PAGE 2: DELIVERY & PICKUP PAGE VIEW                   -->
-  <!-- ======================================================== -->
-  <section id="view-delivery" class="page-view hidden-view max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 space-y-6">
-    <div class="space-y-2">
-      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold font-mono uppercase">
-        <span>Условия доставки и самовывоза</span>
-      </div>
-      <h1 id="deliveryPageTitle" class="font-heading font-black text-2xl sm:text-4xl text-slate-900 uppercase">
-        Доставка и самовывоз в г. Кяхта
-      </h1>
-      <p id="deliveryPageSub" class="text-sm text-slate-600 max-w-3xl">
-        Служба доставки сети «СушиМания 03». Быстро, горячо и прямо до вашей двери.
-      </p>
+  <!-- PAGE 2: DELIVERY -->
+  <section id="view-delivery" class="page-view max-w-[960px] mx-auto px-3 sm:px-5 py-8 pb-28 sm:pb-16 space-y-6">
+    <div class="space-y-1.5">
+      <button onclick="navigateTo('home')" class="inline-flex items-center gap-1.5 text-xs font-medium text-muted hover:text-ink mb-2">&larr; Вернуться в меню</button>
+      <h1 id="deliveryPageTitle" class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Доставка и самовывоз в г. Кяхта</h1>
+      <p id="deliveryPageSub" class="text-sm text-muted">Оперативная доставка по городу и ближайшим посёлкам.</p>
     </div>
 
-    <!-- Active City Delivery Summary Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
-        <div class="w-9 h-9 rounded-xl bg-red-50 text-brand-red flex items-center justify-center shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
-        <div class="font-heading font-black text-sm text-slate-900 uppercase">Бесплатная доставка</div>
-        <div id="delTermFreeThreshold" class="font-mono text-lg font-bold text-brand-red">от 1 000 ₽</div>
-        <p id="delTermFreeDesc" class="text-xs text-slate-500 leading-relaxed">
-          При сумме заказа ниже порога стоимость курьерской доставки по городу составляет 150 ₽.
-        </p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+      <div class="p-5 rounded-2xl bg-pill space-y-1.5">
+        <div class="text-xs text-muted">Бесплатная доставка</div>
+        <div id="delTermFreeThreshold" class="text-xl font-bold text-ink tabular-nums">от 1 000 ₽</div>
+        <p id="delTermFreeDesc" class="text-xs text-muted leading-relaxed">Ниже порога — 150 ₽ по городу.</p>
       </div>
-
-      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
-        <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <div class="font-heading font-black text-sm text-slate-900 uppercase">Время ожидания</div>
-        <div id="delTermTime" class="font-mono text-lg font-bold text-emerald-600">35–50 минут</div>
-        <p class="text-xs text-slate-500 leading-relaxed">
-          В праздничные и предпраздничные дни время может немного увеличиваться, оператор всегда предупредит.
-        </p>
+      <div class="p-5 rounded-2xl bg-pill space-y-1.5">
+        <div class="text-xs text-muted">Время ожидания</div>
+        <div id="delTermTime" class="text-xl font-bold text-ink tabular-nums">35–50 мин</div>
+        <p class="text-xs text-muted leading-relaxed">В часы пик время может незначительно увеличиваться.</p>
       </div>
-
-      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
-        <div class="w-9 h-9 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center shrink-0"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-        <div class="font-heading font-black text-sm text-slate-900 uppercase">Самовывоз</div>
-        <div id="delTermPickupAddress" class="font-mono text-xs font-bold text-slate-800 truncate">ул. Ленина, 52</div>
-        <p id="delTermPickupDesc" class="text-xs text-slate-500 leading-relaxed">
-          Забирайте заказ лично без платы за доставку. Готовность через 15–25 минут после подтверждения.
-        </p>
+      <div class="p-5 rounded-2xl bg-pill space-y-1.5">
+        <div class="text-xs text-muted">Самовывоз</div>
+        <div id="delTermPickupAddress" class="text-base font-bold text-ink truncate">ул. Ленина, 52</div>
+        <p id="delTermPickupDesc" class="text-xs text-muted leading-relaxed">Готовность через 15–25 минут.</p>
       </div>
     </div>
 
-    <!-- 2 Branches Delivery Thresholds & Coverage -->
-    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-4">
+    <div class="space-y-3">
+      <h3 class="font-bold text-base text-ink">Филиалы и зоны доставки</h3>
+      <div id="networkZonesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: CONTACTS / BRANCHES -->
+  <section id="view-contacts" class="page-view max-w-[960px] mx-auto px-3 sm:px-5 py-8 pb-28 sm:pb-16 space-y-6">
+    <div class="space-y-1.5">
+      <button onclick="navigateTo('home')" class="inline-flex items-center gap-1.5 text-xs font-medium text-muted hover:text-ink mb-2">&larr; Вернуться в меню</button>
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Филиалы сети «СушиМания 03»</h1>
+      <p class="text-sm text-muted">Доставка и самовывоз в г. Кяхта и г. Улан-Удэ (с. Сотниково).</p>
+    </div>
+
+    <div id="branchesDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+  </section>
+
+  <!-- MOBILE / DESKTOP NAVIGATION DRAWER (Bottom Sheet on Mobile like sushi03.ru) -->
+  <div id="navSheetBackdrop" onclick="closeNavSheet()" class="fixed inset-0 z-50 bg-black/40 hidden"></div>
+  <div id="navSheet" class="fixed bottom-0 left-0 right-0 sm:top-0 sm:bottom-0 sm:right-auto sm:w-80 z-50 bg-white rounded-t-3xl sm:rounded-none p-5 sm:p-6 transform translate-y-full sm:-translate-y-0 sm:-translate-x-full transition-transform duration-200 flex flex-col justify-between gap-6 max-h-[85vh] sm:max-h-none overflow-y-auto pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+    <div class="space-y-5">
+      <div class="w-10 h-1 rounded-full bg-gray-200 mx-auto sm:hidden"></div>
       <div class="flex items-center justify-between">
-        <h3 class="font-heading font-black text-base text-slate-900 uppercase">Тарифы по филиалам сети «СушиМания 03»</h3>
-        <span class="text-xs text-slate-400 font-mono">Выберите город для переключения</span>
-      </div>
-      <div id="networkZonesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <!-- Rendered by JavaScript -->
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================== -->
-  <!-- 6. PAGE 4: BRANCHES DIRECTORY (2 CITIES) -->
-  <!-- ======================================================== -->
-  <section id="view-contacts" class="page-view hidden-view max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 space-y-6">
-    <div class="space-y-2">
-      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-semibold font-mono uppercase">
-        <span>Филиалы и самовывоз</span>
-      </div>
-      <h1 class="font-heading font-black text-2xl sm:text-4xl text-slate-900 uppercase">
-        Наши рестораны и пункты самовывоза
-      </h1>
-      <p class="text-sm text-slate-600 max-w-2xl">Доставка и самовывоз в г. Кяхта и г. Улан-Удэ (с. Сотниково). Выберите ваш филиал для оформления заказа.</p>
-    </div>
-
-    <!-- 4 Branch Cards -->
-    <div id="branchesDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <!-- Rendered dynamically by JavaScript -->
-    </div>
-  </section>
-
-  <!-- ======================================================== -->
-  <!-- 7. CART DRAWER (Strict Light Slide-over Side Panel)       -->
-  <!-- ======================================================== -->
-  <div id="cartDrawerBackdrop" onclick="cart.closeDrawer()" class="fixed inset-0 z-50 bg-slate-950/40 backdrop-blur-xs hidden transition-opacity duration-300"></div>
-
-  <div id="cartDrawer" class="fixed top-0 right-0 bottom-0 z-50 w-full sm:max-w-md bg-white shadow-drawer flex flex-col transform translate-x-full transition-transform duration-300 ease-out">
-    
-    <!-- Drawer Header -->
-    <div class="p-4 sm:p-5 border-b border-slate-200 flex items-center justify-between bg-white shrink-0">
-      <div class="flex items-center gap-2.5">
-        <div class="w-8 h-8 rounded-full bg-brand-redLight text-brand-red flex items-center justify-center shrink-0"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-        <div>
-          <h3 class="font-heading font-black text-base text-slate-900 uppercase">Ваш заказ</h3>
-          <div id="cartDrawerBranchLabel" class="text-[11px] text-slate-500 font-mono">Филиал: г. Кяхта</div>
+        <div class="flex items-center gap-2">
+          <img src="assets/logos/logo-minimal.jpg" alt="СушиМания 03" class="w-7 h-7 rounded-full object-cover border border-gray-100">
+          <span class="font-extrabold text-sm tracking-tight text-ink uppercase">СУШИ<span class="text-accent">&bull;</span>МАНИЯ <span class="text-muted text-xs">03</span></span>
         </div>
+        <button onclick="closeNavSheet()" class="w-8 h-8 rounded-full bg-pill hover:bg-pillHover flex items-center justify-center text-ink text-lg">&times;</button>
       </div>
-      <button onclick="cart.closeDrawer()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 flex items-center justify-center text-lg font-bold transition-colors">
-        &times;
-      </button>
+      <nav class="flex flex-col space-y-1">
+        <button onclick="closeNavSheet(); navigateTo('home')" class="py-2.5 text-left text-base font-bold text-ink hover:text-accent transition-colors">Меню</button>
+        <button onclick="closeNavSheet(); navigateTo('promos')" class="py-2.5 text-left text-base font-bold text-ink hover:text-accent transition-colors">Акции и подарки</button>
+        <button onclick="closeNavSheet(); navigateTo('delivery')" class="py-2.5 text-left text-base font-bold text-ink hover:text-accent transition-colors">Доставка</button>
+        <button onclick="closeNavSheet(); navigateTo('contacts')" class="py-2.5 text-left text-base font-bold text-ink hover:text-accent transition-colors">Филиалы</button>
+      </nav>
     </div>
 
-    <!-- Drawer Content (Scrollable) -->
+    <div class="pt-4 border-t border-gray-100 space-y-3 text-xs">
+      <div>
+        <div id="navSheetBranchName" class="font-semibold text-ink">г. Кяхта, ул. Ленина, 52</div>
+        <div id="navSheetBranchHours" class="text-muted mt-0.5">Ежедневно 10:00–22:00</div>
+      </div>
+      <a id="navSheetPhone" href="tel:+79244527272" class="block w-full py-2.5 rounded-full bg-pill hover:bg-pillHover text-center font-semibold text-ink transition-colors">
+        Позвонить: +7 (924) 452-72-72
+      </a>
+      <a href="https://vk.ru/sushimania03" target="_blank" rel="noopener" class="block text-center text-muted hover:text-ink py-1">
+        ВКонтакте: vk.com/sushimania03
+      </a>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cartDrawerBackdrop" onclick="cart.closeDrawer()" class="fixed inset-0 z-50 bg-black/40 hidden"></div>
+
+  <div id="cartDrawer" class="fixed top-0 right-0 bottom-0 z-50 w-full sm:max-w-md bg-white flex flex-col transform translate-x-full transition-transform duration-200 ease-out">
+    <div class="px-5 py-4 border-b border-gray-100 flex items-center justify-between shrink-0">
+      <div>
+        <h3 class="font-bold text-base text-ink">Ваш заказ</h3>
+        <div id="cartDrawerBranchLabel" class="text-xs text-muted">Филиал: г. Кяхта</div>
+      </div>
+      <button onclick="cart.closeDrawer()" class="w-8 h-8 rounded-full bg-pill hover:bg-pillHover text-ink flex items-center justify-center text-lg">&times;</button>
+    </div>
+
     <div class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-5">
-      
-      <!-- Delivery / Pickup Tabs -->
-      <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200 text-xs font-semibold">
-        <button id="tabDelivery" onclick="cart.setOrderType('delivery')" class="py-2 rounded-lg bg-white text-slate-900 shadow-xs font-bold transition-all">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Доставка</span>
-        </button>
-        <button id="tabPickup" onclick="cart.setOrderType('pickup')" class="py-2 rounded-lg text-slate-600 hover:text-slate-900 transition-all">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Самовывоз</span>
-        </button>
+      <div class="grid grid-cols-2 p-1 rounded-full bg-pill text-xs">
+        <button id="tabDelivery" onclick="cart.setOrderType('delivery')" class="py-2 rounded-full bg-ink text-white font-semibold transition-colors">Доставка</button>
+        <button id="tabPickup" onclick="cart.setOrderType('pickup')" class="py-2 rounded-full text-muted hover:text-ink font-medium transition-colors">Самовывоз</button>
       </div>
 
-      <!-- Free Delivery & Gifts Dynamic Progress Bar -->
-      <div id="cartProgressBarCard" class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-        <div class="flex items-center justify-between text-xs font-semibold">
-          <span id="progressBarLabel" class="text-slate-700">До бесплатной доставки:</span>
-          <span id="progressBarValue" class="font-mono font-bold text-brand-red">1 000 ₽</span>
+      <div id="cartProgressBarCard" class="p-3.5 rounded-2xl bg-pill space-y-2">
+        <div class="flex items-center justify-between text-xs">
+          <span id="progressBarLabel" class="text-muted">До бесплатной доставки:</span>
+          <span id="progressBarValue" class="font-semibold text-ink tabular-nums">1 000 ₽</span>
         </div>
-        <!-- Bar track -->
-        <div class="w-full h-2.5 rounded-full bg-slate-200 overflow-hidden relative">
-          <div id="cartProgressBarFill" class="h-full bg-gradient-to-r from-brand-red to-emerald-500 transition-all duration-300 w-0"></div>
+        <div class="w-full h-1.5 rounded-full bg-gray-200 overflow-hidden">
+          <div id="cartProgressBarFill" class="h-full bg-ink transition-all duration-300 w-0"></div>
         </div>
-        <div id="progressBarNextGoal" class="text-[11px] text-slate-500 font-medium">
-          Добавьте блюд на 1 000 ₽ для бесплатной доставки!
-        </div>
+        <div id="progressBarNextGoal" class="text-[11px] text-muted">Добавьте блюд на 1 000 ₽ для бесплатной доставки.</div>
       </div>
 
-      <!-- Items List -->
       <div class="space-y-3">
         <div class="flex items-center justify-between">
-          <span class="text-xs font-bold text-slate-700 uppercase tracking-wider font-mono">Состав заказа</span>
-          <button onclick="cart.clearCart()" class="text-[11px] text-slate-400 hover:text-brand-red transition-colors">
-            Очистить
-          </button>
+          <span class="text-xs font-semibold text-muted">Состав заказа</span>
+          <button onclick="cart.clearCart()" class="text-xs text-muted hover:text-accent transition-colors">Очистить</button>
         </div>
 
-        <div id="cartItemsList" class="space-y-2.5">
-          <!-- Rendered dynamically by JavaScript -->
-        </div>
+        <div id="cartItemsList" class="space-y-2.5"></div>
 
-        <!-- Empty Cart Notice -->
         <div id="cartEmptyState" class="text-center py-12 space-y-3">
-          <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-          <div class="font-heading font-bold text-slate-800 text-base">Корзина пуста</div>
-          <p class="text-xs text-slate-500 max-w-xs mx-auto">
-            Добавьте любимые сеты, роллы, пиццу или бургеры из нашего каталога.
-          </p>
-          <button onclick="cart.closeDrawer(); navigateTo('menu')" class="px-5 py-2 rounded-xl bg-brand-red text-white text-xs font-bold shadow-xs">
-            Перейти к блюдам
-          </button>
+          <div class="font-semibold text-sm text-ink">Корзина пуста</div>
+          <p class="text-xs text-muted">Добавьте блюда из меню для оформления заказа.</p>
+          <button onclick="cart.closeDrawer(); navigateTo('menu')" class="px-5 py-2.5 rounded-full bg-ink text-white text-xs font-semibold">Перейти в меню</button>
         </div>
       </div>
 
-      <!-- Birthday Discount Checkbox -->
-      <div id="cartBirthdayBlock" class="p-3.5 rounded-2xl bg-purple-50 border border-purple-200 flex items-start gap-3">
-        <input type="checkbox" id="birthdayDiscountCheck" onchange="cart.toggleBirthdayDiscount(this.checked)" class="mt-0.5 w-4 h-4 text-purple-600 rounded border-slate-300 focus:ring-purple-500">
-        <label for="birthdayDiscountCheck" class="text-xs text-purple-900 cursor-pointer">
-          <span class="font-bold block">Скидка 15% в День Рождения</span>
-          <span class="text-[11px] text-purple-700 leading-tight block mt-0.5">
-            Скидка 15% на блюда. Действует при предъявлении паспорта курьеру.
-          </span>
-        </label>
-      </div>
+      <label id="cartBirthdayBlock" class="p-3.5 rounded-2xl bg-pill flex items-start gap-2.5 cursor-pointer">
+        <input type="checkbox" id="birthdayDiscountCheck" onchange="cart.toggleBirthdayDiscount(this.checked)" class="mt-0.5 w-4 h-4 accent-[#D62828] rounded">
+        <span class="text-xs">
+          <span class="font-semibold text-ink block">Скидка 15% в День Рождения</span>
+          <span class="text-[11px] text-muted block mt-0.5">Действует ±3 дня от даты при предъявлении документа.</span>
+        </span>
+      </label>
 
-      <!-- Customer Checkout Details Form -->
-      <div id="cartCustomerForm" class="space-y-3 pt-2 border-t border-slate-200">
-        <div class="text-xs font-bold text-slate-700 uppercase tracking-wider font-mono">Данные для заказа</div>
-        
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-600 mb-1">Ваше имя *</label>
-          <input type="text" id="custName" placeholder="Алексей" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
-        </div>
+      <div id="cartCustomerForm" class="space-y-3 pt-2 border-t border-gray-100">
+        <div class="text-xs font-semibold text-muted">Данные для заказа</div>
+        <input type="text" id="custName" placeholder="Ваше имя *" class="w-full px-4 py-2.5 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
+        <input type="tel" id="custPhone" placeholder="Телефон * (+7 924 000-00-00)" class="w-full px-4 py-2.5 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
 
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-600 mb-1">Номер телефона *</label>
-          <input type="tel" id="custPhone" placeholder="+7 (924) 000-00-00" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 font-mono focus:bg-white focus:border-brand-red focus:outline-none">
-        </div>
-
-        <!-- Address fields (for Delivery only) -->
         <div id="custAddressBlock" class="space-y-2">
-          <div>
-            <label id="custAddressLabel" class="block text-[11px] font-semibold text-slate-600 mb-1">Адрес доставки (г. Кяхта) *</label>
-            <input type="text" id="custAddress" placeholder="ул. Ленина, д. 50" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
-          </div>
+          <input type="text" id="custAddress" placeholder="Адрес доставки *" class="w-full px-4 py-2.5 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
           <div class="grid grid-cols-3 gap-2">
-            <input type="text" id="custApt" placeholder="Кв / офис" class="px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
-            <input type="text" id="custEntrance" placeholder="Подъезд" class="px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
-            <input type="text" id="custFloor" placeholder="Этаж" class="px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
+            <input type="text" id="custApt" placeholder="Кв / офис" class="px-3 py-2 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
+            <input type="text" id="custEntrance" placeholder="Подъезд" class="px-3 py-2 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
+            <input type="text" id="custFloor" placeholder="Этаж" class="px-3 py-2 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
           </div>
         </div>
 
-        <!-- Payment method -->
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-600 mb-1">Способ оплаты</label>
-          <select id="custPayment" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none">
-            <option value="card">Картой при получении (терминал курьера)</option>
-            <option value="sbp">Перевод / СБП (при получении)</option>
-            <option value="cash">Наличными курьеру</option>
-            <option value="cash_change">Наличными (потребуется сдача)</option>
-          </select>
-        </div>
+        <select id="custPayment" class="w-full px-4 py-2.5 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none">
+          <option value="card">Картой при получении (терминал)</option>
+          <option value="sbp">Перевод / СБП при получении</option>
+          <option value="cash">Наличными курьеру</option>
+          <option value="cash_change">Наличными (нужна сдача)</option>
+        </select>
 
-        <!-- Order comments -->
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-600 mb-1">Комментарий к заказу</label>
-          <textarea id="custComment" rows="2" placeholder="Домофон не работает, позвоните за 5 минут..." class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:bg-white focus:border-brand-red focus:outline-none"></textarea>
-        </div>
+        <textarea id="custComment" rows="2" placeholder="Комментарий к заказу..." class="w-full px-4 py-2.5 rounded-xl bg-pill text-xs text-ink focus:bg-white focus:ring-2 focus:ring-ink/15 focus:outline-none"></textarea>
       </div>
-
     </div>
 
-    <!-- Drawer Footer (Calculations & CTA Buttons) -->
-    <div id="cartDrawerFooter" class="p-4 sm:p-5 border-t border-slate-200 bg-white shrink-0 space-y-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      
-      <!-- Cost breakdown -->
-      <div class="space-y-1.5 text-xs">
-        <div class="flex items-center justify-between text-slate-600">
-          <span>Сумма блюд:</span>
-          <span id="summarySubtotal" class="font-mono font-semibold">0 ₽</span>
-        </div>
-        <div id="summaryDiscountRow" class="hidden flex items-center justify-between text-purple-600 font-semibold">
-          <span>Скидка именинника (15%):</span>
-          <span id="summaryDiscount" class="font-mono">-0 ₽</span>
-        </div>
-        <div class="flex items-center justify-between text-slate-600">
-          <span>Упаковка блюд (сервисный сбор):</span>
-          <span id="summaryPackage" class="font-mono font-semibold">20 ₽</span>
-        </div>
-        <div class="flex items-center justify-between text-slate-600">
-          <span id="summaryDeliveryLabel">Доставка:</span>
-          <span id="summaryDelivery" class="font-mono font-semibold text-emerald-600">Бесплатно</span>
-        </div>
-        <div class="flex items-center justify-between text-base font-heading font-black text-slate-900 pt-2 border-t border-slate-100">
-          <span>ИТОГО К ОПЛАТЕ:</span>
-          <span id="summaryTotal" class="text-brand-red font-mono font-black text-xl">0 ₽</span>
+    <div id="cartDrawerFooter" class="p-4 sm:p-5 border-t border-gray-100 bg-white shrink-0 space-y-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div class="space-y-1 text-xs">
+        <div class="flex justify-between text-muted"><span>Блюда</span><span id="summarySubtotal" class="tabular-nums text-ink">0 ₽</span></div>
+        <div id="summaryDiscountRow" class="hidden flex justify-between text-accent"><span>Скидка именинника (15%)</span><span id="summaryDiscount" class="tabular-nums">-0 ₽</span></div>
+        <div class="flex justify-between text-muted"><span>Упаковка</span><span id="summaryPackage" class="tabular-nums text-ink">20 ₽</span></div>
+        <div class="flex justify-between text-muted"><span>Доставка</span><span id="summaryDelivery" class="tabular-nums text-ink">Бесплатно</span></div>
+        <div class="flex justify-between items-baseline text-base font-bold text-ink pt-2 border-t border-gray-100">
+          <span>Итого</span>
+          <span id="summaryTotal" class="tabular-nums">0 ₽</span>
         </div>
       </div>
 
-      <!-- Action Buttons Grid -->
-      <div class="space-y-2 pt-1">
-        <!-- WhatsApp Direct Order -->
-        <button onclick="cart.checkoutWhatsApp()" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-xs transition-all">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-          <span>Оформить заказ в WhatsApp</span>
-        </button>
-
-        <!-- Telegram Direct Order -->
-        <button onclick="cart.checkoutTelegram()" class="w-full py-2.5 px-4 rounded-xl bg-[#229ED9] hover:bg-[#1d8bc0] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-xs transition-all">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.34-.635.34l.213-3.053 5.56-5.023c.24-.213-.054-.334-.373-.121l-6.87 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.46c.536-.196 1.006.128.861.876z"/></svg>
-          <span>Отправить заказ в Telegram</span>
-        </button>
-
+      <div class="space-y-2">
+        <button onclick="cart.checkoutWhatsApp()" class="w-full py-3 rounded-full bg-[#1F9D55] hover:bg-[#198748] text-white font-semibold text-xs sm:text-sm transition-colors">Оформить в WhatsApp</button>
+        <button onclick="cart.checkoutTelegram()" class="w-full py-2.5 rounded-full bg-[#1D8AC1] hover:bg-[#1777A8] text-white font-semibold text-xs sm:text-sm transition-colors">Отправить в Telegram</button>
         <div class="grid grid-cols-2 gap-2 text-xs">
-          <!-- Copy Check to Clipboard -->
-          <button onclick="cart.copyReceipt()" class="py-2.5 px-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold flex items-center justify-center gap-1.5 transition-colors">
-            <svg class="w-3.5 h-3.5 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <span>Скопировать чек</span>
-          </button>
-          <!-- Call Direct to Branch -->
-          <a id="cartCallOperatorBtn" href="tel:+79244527272" class="py-2.5 px-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold flex items-center justify-center gap-1.5 text-center transition-colors">
-            <svg class="w-3.5 h-3.5 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Позвонить</span>
-          </a>
+          <button onclick="cart.copyReceipt()" class="py-2.5 rounded-full bg-pill hover:bg-pillHover text-ink font-medium transition-colors">Скопировать чек</button>
+          <a id="cartCallOperatorBtn" href="tel:+79244527272" class="py-2.5 rounded-full bg-pill hover:bg-pillHover text-ink font-medium text-center transition-colors">Позвонить</a>
         </div>
       </div>
-
-    </div>
-
-  </div>
-
-  <!-- ======================================================== -->
-  <!-- 8. MODAL 1: BRANCH / CITY SELECTOR                       -->
-  <!-- ======================================================== -->
-  <div id="branchModal" class="fixed inset-0 z-50 bg-slate-950/40 backdrop-blur-xs hidden flex items-center justify-center p-3 sm:p-4">
-    <div class="bg-white rounded-3xl max-w-lg w-full border border-slate-200 shadow-xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
-      
-      <div class="p-5 border-b border-slate-100 flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-xl bg-red-50 text-brand-red flex items-center justify-center shrink-0"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-          <div>
-            <h3 class="font-heading font-black text-base text-slate-900 uppercase">Выберите филиал сети</h3>
-            <p class="text-xs text-slate-500 font-medium">Республика Бурятия (Регион 03)</p>
-          </div>
-        </div>
-        <button onclick="closeBranchModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 flex items-center justify-center text-lg font-bold">
-          &times;
-        </button>
-      </div>
-
-      <!-- Branch list container -->
-      <div id="branchModalList" class="p-5 space-y-3 max-h-[70vh] overflow-y-auto">
-        <!-- Rendered by JavaScript -->
-      </div>
-
     </div>
   </div>
 
-  <!-- ======================================================== -->
-  <!-- 9. MODAL 2: PRODUCT DETAILS MODAL                        -->
-  <!-- ======================================================== -->
-  <div id="productModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4 pb-[max(0rem,env(safe-area-inset-bottom))] sm:pb-4">
-    <div class="bg-white rounded-3xl max-w-md w-full border border-slate-200 shadow-xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
-      
-      <div class="relative h-56 bg-slate-100 overflow-hidden">
-        <img id="modalProductImg" src="" alt="" class="w-full h-full object-cover">
-        <button onclick="closeProductModal()" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-slate-800 flex items-center justify-center font-bold text-lg shadow-sm backdrop-blur-sm">
-          &times;
-        </button>
-        <span id="modalProductBadge" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg font-mono text-[10px] font-bold uppercase shadow-sm"></span>
-      </div>
-
-      <div class="p-5 space-y-4">
+  <!-- MODAL 1: BRANCH SELECTOR -->
+  <div id="branchModal" onclick="if(event.target===this) closeBranchModal()" class="fixed inset-0 z-50 bg-black/40 hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-lg w-full overflow-hidden pb-[max(1rem,env(safe-area-inset-bottom))] sm:pb-0">
+      <div class="px-5 py-4 border-b border-gray-100 flex items-center justify-between">
         <div>
-          <div class="flex items-start justify-between gap-2">
-            <h3 id="modalProductTitle" class="font-heading font-black text-xl text-slate-900"></h3>
-            <span id="modalProductPrice" class="font-mono font-bold text-lg text-brand-red shrink-0"></span>
-          </div>
-          <div id="modalProductWeight" class="text-xs text-slate-400 font-mono mt-0.5"></div>
+          <h3 class="font-bold text-base text-ink">Выберите филиал</h3>
+          <p class="text-xs text-muted">Республика Бурятия (03)</p>
         </div>
-
-        <div class="space-y-1.5 text-xs text-slate-600">
-          <span class="font-bold text-slate-800 block uppercase font-mono text-[10px]">Описание и состав:</span>
-          <p id="modalProductDesc" class="leading-relaxed"></p>
-        </div>
-
-        <div id="modalProductIngredientsRow" class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 space-y-1">
-          <span class="font-bold text-slate-700 block text-[11px]">Стандарты качества:</span>
-          <span class="text-[11px] text-slate-500">Приготовлено только из охлажденного лосося и отборных ингредиентов после оформления заказа.</span>
-        </div>
-
-        <button id="modalProductAddBtn" class="w-full py-3 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold text-xs sm:text-sm shadow-brand-red transition-all">
-          Добавить в заказ
-        </button>
+        <button onclick="closeBranchModal()" class="w-8 h-8 rounded-full bg-pill hover:bg-pillHover text-ink flex items-center justify-center text-lg">&times;</button>
       </div>
-
+      <div id="branchModalList" class="p-4 sm:p-5 space-y-3 max-h-[70vh] overflow-y-auto"></div>
     </div>
   </div>
 
-    <!-- ======================================================== -->
-  <!-- 10. MODAL: PROMOTIONS & GIFTS DETAILS MODAL              -->
-  <!-- ======================================================== -->
-  <div id="promoDetailsModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full p-5 sm:p-6 shadow-2xl relative border border-slate-100 flex flex-col gap-4 max-h-[92vh] overflow-y-auto animate-in fade-in zoom-in-95 duration-200">
-      <div class="flex items-start justify-between">
-        <div class="flex items-center gap-3">
-          <span class="w-10 h-10 rounded-2xl bg-rose-50 text-brand-red flex items-center justify-center font-bold text-lg border border-rose-100 shadow-2xs">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V4a2 2 0 112 2h-2zm0 0V4a2 2 0 10-2 2h2m-7 4h14a2 2 0 012 2v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7a2 2 0 012-2z"/></svg>
-          </span>
-          <div>
-            <span id="promoModalCategory" class="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400">Спецпредложение</span>
-            <h3 id="promoModalTitle" class="font-heading font-black text-lg sm:text-xl text-slate-900 leading-snug">Ролл «Темпура» в подарок</h3>
-          </div>
+  <!-- MODAL 2: PRODUCT DETAILS (2-column on desktop like sushi03.ru) -->
+  <div id="productModal" onclick="if(event.target===this) closeProductModal()" class="fixed inset-0 z-50 bg-black/40 hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-2xl w-full overflow-hidden relative pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:pb-0">
+      <button onclick="closeProductModal()" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-white/90 hover:bg-white shadow-sm text-ink flex items-center justify-center text-lg">&times;</button>
+      <div class="grid grid-cols-1 sm:grid-cols-2">
+        <div class="relative aspect-square bg-pill overflow-hidden">
+          <img id="modalProductImg" src="" alt="" class="w-full h-full object-cover">
+          <span id="modalProductBadge" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-[10px] font-bold uppercase text-ink"></span>
         </div>
-        <button onclick="closePromoModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold text-lg transition-colors">
-          &times;
-        </button>
-      </div>
-
-      <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-        <div class="font-bold text-sm text-slate-900 mb-1.5 flex items-center gap-1.5">
-          <span>Условие получения:</span>
-          <span class="text-brand-red font-mono font-extrabold" id="promoModalCondition">от 1 500 ₽</span>
-        </div>
-        <p id="promoModalDesc" class="text-xs text-slate-600 leading-relaxed">
-          Фирменный горячий ролл с лососем и сливочным сыром в хрустящей панировке бесплатно к заказу.
-        </p>
-      </div>
-
-      <div class="space-y-2 text-xs text-slate-600">
-        <div class="font-bold text-slate-800 text-[11px] uppercase tracking-wider font-mono">Правила применения:</div>
-        <ul id="promoModalRules" class="list-disc list-inside space-y-1 text-slate-600">
-          <li>Подарок подтверждается оператором при оформлении заказа.</li>
-          <li>Действует во всех филиалах сети (Кяхта и Сотниково).</li>
-          <li>Не суммируется со специальными купонами.</li>
-        </ul>
-      </div>
-
-      <div class="pt-2 flex items-center gap-2">
-        <button onclick="closePromoModal(); navigateTo('menu');" class="flex-1 py-3 px-4 rounded-xl bg-brand-red hover:bg-brand-red-dark text-white font-bold text-sm shadow-md transition-all text-center">
-          Перейти к блюдам
-        </button>
-        <button onclick="closePromoModal()" class="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
-          Закрыть
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ======================================================== -->
-  <!-- 11. FOOTER (Clean, Structured, Corporate)                 -->
-  <!-- ======================================================== -->
-  <footer class="bg-white border-t border-slate-200 mt-16 pt-12 pb-12 text-slate-600 text-xs">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 space-y-8">
-      
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        <!-- Col 1: Brand Info -->
-        <div class="space-y-3">
-          <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-full overflow-hidden border border-brand-red shrink-0">
-              <img src="assets/logos/sushimania03_logo_square_1080.jpg" alt="СушиМания 03" class="w-full h-full object-cover">
-            </div>
-            <div class="font-heading font-black text-base text-slate-900 uppercase">
-              СУШИ<span class="text-brand-red">МАНИЯ</span> <span class="font-mono text-[10px] text-brand-red">03</span>
-            </div>
-          </div>
-          <div class="font-mono text-[11px] text-slate-400">
-            &copy; 2026 «СушиМания 03». Все права защищены.
-          </div>
-        </div>
-
-        <!-- Col 2: Navigation -->
-        <div class="space-y-2">
-          <div class="font-heading font-bold text-slate-900 uppercase text-xs">Разделы сайта</div>
-          <ul class="space-y-1.5 font-medium text-slate-600">
-            <li><a href="#/home" onclick="navigateTo('home')" class="hover:text-brand-red transition-colors">Главная страница</a></li>
-            <li><a href="#/menu" onclick="navigateTo('menu')" class="hover:text-brand-red transition-colors">Меню и каталог блюд</a></li>
-            <li><a href="#/delivery" onclick="navigateTo('delivery')" class="hover:text-brand-red transition-colors">Условия доставки и зон</a></li>
-            <li><a href="#/promos" onclick="navigateTo('promos')" class="hover:text-brand-red transition-colors">Акции и подарки</a></li>
-            <li><a href="#/contacts" onclick="navigateTo('contacts')" class="hover:text-brand-red transition-colors">Филиалы и адреса</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Branches Quick Contacts -->
-        <div class="space-y-2">
-          <div class="font-heading font-bold text-slate-900 uppercase text-xs">Филиалы в Бурятии</div>
-          <div class="space-y-2.5 text-[11px] font-mono">
-            <div>
-              <strong class="text-slate-800 block">г. Кяхта:</strong>
-              <span>ул. Ленина, 52 &bull; <a href="tel:+79244527272" class="text-brand-red hover:underline">+7 (924) 452-72-72</a></span>
-            </div>
-            <div>
-              <strong class="text-slate-800 block">г. Улан-Удэ / с. Сотниково:</strong>
-              <span>ул. Трактовая, 2л/1 &bull; <a href="tel:+73012550303" class="text-brand-red hover:underline">+7 (3012) 55-03-03</a></span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Col 4: Social & Legal -->
-        <div class="space-y-3">
-          <div class="font-heading font-bold text-slate-900 uppercase text-xs">Мы в соцсетях</div>
+        <div class="p-5 sm:p-6 flex flex-col justify-between gap-4">
           <div class="space-y-2">
-            <a href="https://vk.ru/sushimania03" target="_blank" rel="noopener" class="flex items-center gap-2 p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-medium transition-colors">
-              <span class="text-blue-600 font-bold text-sm">VK</span>
-              <span>ВКонтакте: vk.com/sushimania03</span>
-            </a>
+            <h3 id="modalProductTitle" class="font-bold text-xl text-ink leading-snug pr-6"></h3>
+            <div id="modalProductWeight" class="text-xs text-muted"></div>
+            <p id="modalProductDesc" class="text-xs sm:text-sm text-muted leading-relaxed pt-1"></p>
           </div>
+          <button id="modalProductAddBtn" class="w-full py-3 rounded-full bg-ink hover:bg-accent text-white font-semibold text-sm transition-colors">
+            Добавить в заказ
+          </button>
         </div>
+      </div>
+    </div>
+  </div>
 
+  <!-- MODAL 3: PROMO DETAILS -->
+  <div id="promoDetailsModal" onclick="if(event.target===this) closePromoModal()" class="fixed inset-0 z-50 bg-black/40 hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-lg w-full p-5 sm:p-6 space-y-4 max-h-[90vh] overflow-y-auto pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span id="promoModalCategory" class="text-xs font-semibold text-accent">Акция</span>
+          <h3 id="promoModalTitle" class="font-bold text-lg text-ink mt-0.5"></h3>
+        </div>
+        <button onclick="closePromoModal()" class="w-8 h-8 rounded-full bg-pill hover:bg-pillHover text-ink flex items-center justify-center text-lg">&times;</button>
+      </div>
+      <div class="p-4 rounded-2xl bg-pill space-y-1">
+        <div class="text-xs text-muted">Условие: <span id="promoModalCondition" class="font-semibold text-ink"></span></div>
+        <p id="promoModalDesc" class="text-xs text-ink leading-relaxed"></p>
+      </div>
+      <ul id="promoModalRules" class="list-disc list-inside space-y-1 text-xs text-muted"></ul>
+      <div class="pt-1 flex items-center gap-2">
+        <button onclick="closePromoModal(); navigateTo('menu');" class="flex-1 py-3 rounded-full bg-ink hover:bg-accent text-white font-semibold text-xs sm:text-sm transition-colors">Перейти к меню</button>
+        <button onclick="closePromoModal()" class="px-5 py-3 rounded-full bg-pill hover:bg-pillHover text-ink font-medium text-xs sm:text-sm transition-colors">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (Clean Light Minimalist like sushi03.ru) -->
+  <footer class="border-t border-gray-100 mt-auto py-10 text-xs text-muted">
+    <div class="max-w-[960px] mx-auto px-3 sm:px-5 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="flex items-center gap-2">
+            <img src="assets/logos/logo-minimal.jpg" alt="СушиМания 03" class="w-6 h-6 rounded-full object-cover border border-gray-100">
+            <span class="font-extrabold text-sm tracking-tight text-ink uppercase">СУШИ<span class="text-accent">&bull;</span>МАНИЯ 03</span>
+          </div>
+          <div>г. Кяхта, ул. Ленина, 52 &bull; Улан-Удэ, с. Сотниково, Трактовая, 2л/1</div>
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="tel:+79244527272" class="px-3.5 py-2 rounded-full bg-pill hover:bg-pillHover text-ink font-medium tabular-nums transition-colors">+7 (924) 452-72-72</a>
+          <a href="https://vk.ru/sushimania03" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-full bg-pill hover:bg-pillHover text-ink font-medium transition-colors">VK</a>
+        </div>
       </div>
 
+      <div class="pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-[11px]">
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#/home" onclick="navigateTo('home')" class="hover:text-ink">Меню</a>
+          <a href="#/delivery" onclick="navigateTo('delivery')" class="hover:text-ink">Доставка</a>
+          <a href="#/promos" onclick="navigateTo('promos')" class="hover:text-ink">Акции</a>
+          <a href="#/contacts" onclick="navigateTo('contacts')" class="hover:text-ink">Филиалы</a>
+        </div>
+        <div>&copy; 2026 СушиМания 03</div>
+      </div>
     </div>
   </footer>
 
-  <!-- ======================================================== -->
-  <!-- 12. MOBILE BOTTOM NAVIGATION BAR -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-4 pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))] flex items-center justify-between">
-    <button onclick="navigateTo('menu')" class="flex flex-col items-center gap-1 text-slate-600 hover:text-brand-red transition-colors">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-      <span class="text-[10px] font-bold">Меню</span>
-    </button>
-    <button onclick="navigateTo('promos')" class="flex flex-col items-center gap-1 text-slate-600 hover:text-brand-red transition-colors">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
-      <span class="text-[10px] font-bold">Акции</span>
-    </button>
-    <button onclick="navigateTo('contacts')" class="flex flex-col items-center gap-1 text-slate-600 hover:text-brand-red transition-colors">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-      <span class="text-[10px] font-bold">Филиалы</span>
-    </button>
-    <button onclick="cart.openDrawer()" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-red text-white shadow-xs font-bold text-xs">
-      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-      <span id="mobileBottomCartSum">0 ₽</span>
+  <!-- MOBILE FLOATING CART BAR (sushi03.ru style) -->
+  <div id="mobileFloatingCart" class="sm:hidden fixed bottom-4 left-3 right-3 z-40 hidden pb-[env(safe-area-inset-bottom)]">
+    <button onclick="cart.openDrawer()" class="w-full h-13 py-3.5 px-5 rounded-2xl bg-ink text-white shadow-lg flex items-center justify-between text-sm font-semibold">
+      <span class="flex items-center gap-2.5">
+        <span id="mobileCartCountBadge" class="px-2 py-0.5 rounded-full bg-accent text-white text-xs font-bold tabular-nums">0</span>
+        <span>Мой заказ</span>
+      </span>
+      <span id="mobileBottomCartSum" class="tabular-nums">0 ₽</span>
     </button>
   </div>
 
-  <!-- Toast Notifications Container -->
-  <div id="toastContainer" class="fixed top-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+  <!-- TOASTS -->
+  <div id="toastContainer" class="fixed bottom-20 left-3 right-3 sm:bottom-auto sm:top-20 sm:left-auto sm:right-5 z-40 space-y-2 pointer-events-none flex flex-col items-center sm:items-end"></div>
 
-  <!-- ======================================================== -->
-  <!-- 13. JAVASCRIPT APPLICATION LOGIC                          -->
-  <!-- ======================================================== -->
   <script>
-    // --- 1. BRANCH NETWORK DATA (2 BRANCHES IN BURYATIA) ---
     const BRANCHES = {
       kyakhta: {
         id: 'kyakhta',
@@ -1096,6 +624,20 @@
       showToast(`Выбран филиал: ${BRANCHES[branchId].city}`, 'success');
     }
 
+    function openNavSheet() {
+      document.getElementById('navSheetBackdrop').classList.remove('hidden');
+      const sheet = document.getElementById('navSheet');
+      sheet.classList.remove('translate-y-full', 'sm:-translate-x-full');
+    }
+
+    function closeNavSheet() {
+      const sheet = document.getElementById('navSheet');
+      sheet.classList.add('translate-y-full', 'sm:-translate-x-full');
+      setTimeout(() => {
+        document.getElementById('navSheetBackdrop').classList.add('hidden');
+      }, 200);
+    }
+
     function openBranchModal() {
       renderBranchModal();
       document.getElementById('branchModal').classList.remove('hidden');
@@ -1112,21 +654,21 @@
       container.innerHTML = Object.values(BRANCHES).map(branch => {
         const isCurrent = branch.id === activeBranchId;
         return `
-          <div onclick="switchBranch('${branch.id}')" class="p-4 rounded-2xl ${isCurrent ? 'bg-red-50 border-2 border-brand-red shadow-xs' : 'bg-slate-50 hover:bg-slate-100 border border-slate-200'} flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-all cursor-pointer">
+          <div onclick="switchBranch('${branch.id}')" class="p-4 rounded-2xl ${isCurrent ? 'bg-pill ring-2 ring-ink' : 'bg-pill/60 hover:bg-pill'} flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer transition-colors">
             <div class="space-y-1">
               <div class="flex items-center gap-2">
-                <span class="font-heading font-black text-sm text-slate-900">${branch.city}</span>
-                ${isCurrent ? '<span class="px-2 py-0.5 rounded font-mono font-bold text-[9px] bg-brand-red text-white uppercase tracking-wider">Текущий</span>' : ''}
+                <span class="font-bold text-sm text-ink">${branch.city}</span>
+                ${isCurrent ? '<span class="px-2 py-0.5 rounded-full text-[10px] bg-ink text-white font-semibold">Выбран</span>' : ''}
               </div>
-              <div class="text-xs text-slate-600 font-mono">${branch.address}</div>
-              <div class="text-[11px] text-slate-500">
-                Доставка: от <strong class="text-brand-red">${branch.freeDeliveryFrom} ₽</strong> бесплатно &bull; ${branch.workHours}
+              <div class="text-xs text-muted">${branch.address}</div>
+              <div class="text-[11px] text-muted">
+                Бесплатно от <span class="text-ink font-semibold">${branch.freeDeliveryFrom} ₽</span> &bull; ${branch.workHours}
               </div>
             </div>
-            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-200">
-              <span class="font-mono text-xs font-bold text-slate-700">${branch.phone}</span>
-              <button onclick="event.stopPropagation(); switchBranch('${branch.id}')" class="px-3.5 py-1.5 rounded-xl ${isCurrent ? 'bg-emerald-600 text-white font-bold' : 'bg-white text-slate-700 hover:text-slate-900 border border-slate-200'} text-xs font-mono shadow-xs">
-                ${isCurrent ? '✓ Активен' : 'Выбрать'}
+            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
+              <span class="text-xs font-medium text-ink tabular-nums">${branch.phone}</span>
+              <button onclick="event.stopPropagation(); switchBranch('${branch.id}')" class="px-3.5 py-1.5 rounded-full ${isCurrent ? 'bg-ink text-white' : 'bg-white text-ink'} text-xs font-semibold">
+                ${isCurrent ? 'Активен' : 'Выбрать'}
               </button>
             </div>
           </div>
@@ -1136,80 +678,40 @@
 
     function applyBranchToUI() {
       const branch = getActiveBranch();
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
 
-      // Header City
-      const headerCity = document.getElementById('headerCityName');
-      if (headerCity) headerCity.textContent = branch.city;
+      setTxt('heroBranchPill', `${branch.city} · ${branch.workHours}`);
+      setTxt('headerAddressBarText', `${branch.cityName}, ${branch.shortAddress}`);
+      setTxt('headerPhoneText', branch.phone);
 
-      // Hero branch button
-      const heroBtn = document.getElementById('heroBranchBtnText');
-      if (heroBtn) heroBtn.textContent = `Филиал: ${branch.city}`;
-
-      // Hero delivery terms
-      const heroFree = document.getElementById('heroFreeDeliveryTerms');
-      if (heroFree) heroFree.textContent = `Бесплатно от ${branch.freeDeliveryFrom} ₽`;
-
-      // Header Phone
       const headerPhoneLink = document.getElementById('headerPhoneLink');
-      const headerPhoneText = document.getElementById('headerPhoneText');
       if (headerPhoneLink) headerPhoneLink.href = `tel:${branch.phoneClean}`;
-      if (headerPhoneText) headerPhoneText.textContent = branch.phone;
 
-      // Mobile Subheader
-      const mobileAddr = document.getElementById('mobileSubheaderAddress');
-      const mobileHours = document.getElementById('mobileWorkHours');
-      if (mobileAddr) mobileAddr.textContent = `${branch.cityName}, ${branch.shortAddress}`;
-      if (mobileHours) mobileHours.textContent = branch.workHours;
-
-      // Header Address Text
-      const headerAddr = document.getElementById('headerAddressText');
-      if (headerAddr) {
-        if (window.cart && cart.orderType === 'pickup') {
-          headerAddr.textContent = branch.shortAddress;
-        } else {
-          headerAddr.textContent = `${branch.cityName}, ${branch.shortAddress}`;
-        }
+      setTxt('navSheetBranchName', branch.address);
+      setTxt('navSheetBranchHours', `Ежедневно ${branch.workHours}`);
+      const navPhone = document.getElementById('navSheetPhone');
+      if (navPhone) {
+        navPhone.href = `tel:${branch.phoneClean}`;
+        navPhone.textContent = `Позвонить: ${branch.phone}`;
       }
 
-      // Delivery Page
-      const delTitle = document.getElementById('deliveryPageTitle');
-      const delSub = document.getElementById('deliveryPageSub');
-      const delThresh = document.getElementById('delTermFreeThreshold');
-      const delDesc = document.getElementById('delTermFreeDesc');
-      const delPickAddr = document.getElementById('delTermPickupAddress');
-      const delPickDesc = document.getElementById('delTermPickupDesc');
-      const delTime = document.getElementById('delTermTime');
+      setTxt('deliveryPageTitle', `Доставка и самовывоз в ${branch.city}`);
+      setTxt('deliveryPageSub', `${branch.name}. Зона: ${branch.zones}.`);
+      setTxt('delTermFreeThreshold', `от ${branch.freeDeliveryFrom} ₽`);
+      setTxt('delTermFreeDesc', `Ниже порога — ${branch.deliveryCost} ₽ по городу.`);
+      setTxt('delTermPickupAddress', branch.shortAddress);
+      setTxt('delTermPickupDesc', `Готовность через ${branch.pickupTime}. График: ${branch.workHours}.`);
+      setTxt('delTermTime', branch.deliveryTime);
 
-      if (delTitle) delTitle.textContent = `Доставка и самовывоз в ${branch.city}`;
-      if (delSub) delSub.textContent = `Служба доставки филиала «${branch.name}». Время работы: ${branch.workHours}.`;
-      if (delThresh) delThresh.textContent = `от ${branch.freeDeliveryFrom} ₽`;
-      if (delDesc) delDesc.textContent = `При сумме заказа до ${branch.freeDeliveryFrom} ₽ стоимость курьерской доставки по городу составляет ${branch.deliveryCost} ₽. Зоны: ${branch.zones}.`;
-      if (delPickAddr) delPickAddr.textContent = branch.shortAddress;
-      if (delPickDesc) delPickDesc.textContent = `Забирайте заказ лично без платы за доставку. Готовность: ${branch.pickupTime}.`;
-      if (delTime) delTime.textContent = branch.deliveryTime;
-
-      // Stories delivery threshold
-      const storyDel = document.getElementById('storyDeliveryThreshold');
-      if (storyDel) storyDel.textContent = `От ${branch.freeDeliveryFrom} ₽ в заказе`;
-
-      // Cart Drawer elements
-      const drawerBranch = document.getElementById('cartDrawerBranchLabel');
-      if (drawerBranch) drawerBranch.textContent = `Филиал: ${branch.name}`;
-
-      const addrLabel = document.getElementById('custAddressLabel');
-      if (addrLabel) addrLabel.textContent = `Адрес доставки (${branch.cityName}) *`;
+      setTxt('storyDeliveryThreshold', `Бесплатная доставка от ${BRANCHES.kyakhta.freeDeliveryFrom} ₽ в Кяхте и от ${BRANCHES.ulan_ude.freeDeliveryFrom} ₽ в Сотниково`);
+      setTxt('cartDrawerBranchLabel', `Филиал: ${branch.city}`);
 
       const cartCallBtn = document.getElementById('cartCallOperatorBtn');
       if (cartCallBtn) cartCallBtn.href = `tel:${branch.phoneClean}`;
 
-      // Render zones grid on delivery page & branch cards
       renderNetworkZonesGrid();
       renderBranchesDirectoryCards();
-
-      // Recalculate cart UI
-      if (window.cart) {
-        cart.updateUI();
-      }
+      cart.updateUI();
     }
 
     function renderNetworkZonesGrid() {
@@ -1219,14 +721,14 @@
       container.innerHTML = Object.values(BRANCHES).map(b => {
         const isCurr = b.id === activeBranchId;
         return `
-          <div onclick="switchBranch('${b.id}')" class="p-4 rounded-2xl ${isCurr ? 'bg-red-50 border-2 border-brand-red shadow-xs' : 'bg-slate-50 hover:bg-slate-100 border border-slate-200'} space-y-1.5 cursor-pointer transition-all">
+          <div onclick="switchBranch('${b.id}')" class="p-4 rounded-2xl ${isCurr ? 'bg-pill ring-2 ring-ink' : 'bg-pill/60 hover:bg-pill'} space-y-1 cursor-pointer transition-colors">
             <div class="flex items-center justify-between">
-              <span class="font-heading font-black text-sm text-slate-900">${b.city}</span>
-              ${isCurr ? '<span class="text-[9px] font-mono text-brand-red font-bold uppercase">Активен</span>' : ''}
+              <span class="font-bold text-sm text-ink">${b.city}</span>
+              ${isCurr ? '<span class="text-[10px] font-semibold text-accent">Активен</span>' : ''}
             </div>
-            <div class="text-[11px] text-slate-600 font-mono">${b.shortAddress}</div>
-            <div class="text-[11px] text-emerald-700 font-bold">Бесплатно от ${b.freeDeliveryFrom} ₽</div>
-            <div class="text-[10px] text-slate-500 leading-tight">${b.zones}</div>
+            <div class="text-xs text-muted">${b.shortAddress}</div>
+            <div class="text-xs text-ink font-medium">Бесплатно от ${b.freeDeliveryFrom} ₽ (иначе ${b.deliveryCost} ₽)</div>
+            <div class="text-[11px] text-muted">${b.zones}</div>
           </div>
         `;
       }).join('');
@@ -1239,63 +741,34 @@
       container.innerHTML = Object.values(BRANCHES).map(branch => {
         const isCurrent = branch.id === activeBranchId;
         return `
-          <div class="p-6 rounded-3xl ${isCurrent ? 'bg-white border-2 border-brand-red shadow-md' : 'bg-white border border-slate-200 shadow-sm'} flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex items-start justify-between gap-3">
+          <div class="p-5 rounded-2xl bg-pill/70 ${isCurrent ? 'ring-2 ring-ink' : ''} flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-start justify-between gap-2">
                 <div>
-                  <div class="flex items-center gap-2">
-                    <h3 class="font-heading font-black text-xl text-slate-900 uppercase">${branch.city}</h3>
-                    ${isCurrent ? '<span class="px-2 py-0.5 rounded font-mono font-bold text-[9px] bg-brand-red text-white uppercase">Ваш филиал</span>' : ''}
-                  </div>
-                  <div class="font-mono text-xs text-brand-red font-semibold mt-0.5">${branch.name}</div>
+                  <h3 class="font-bold text-base text-ink">${branch.city}</h3>
+                  <div class="text-xs text-muted">${branch.name}</div>
                 </div>
-                <div class="font-mono text-[11px] text-emerald-700 px-2.5 py-1 rounded-xl bg-emerald-50 border border-emerald-200 font-bold whitespace-nowrap">
-                  ${branch.workHours}
-                </div>
+                <span class="px-2.5 py-1 rounded-full bg-white text-xs font-medium text-ink tabular-nums">${branch.workHours}</span>
               </div>
-
-              <div class="space-y-2.5 pt-2 border-t border-slate-100 text-xs">
-                <div>
-                  <span class="text-slate-400 font-mono block text-[10px] uppercase">Адрес ресторана / самовывоза:</span>
-                  <span class="text-slate-800 font-semibold">${branch.address}</span>
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 font-mono">
-                  <div>
-                    <span class="text-slate-400 block text-[10px] uppercase">Основной телефон:</span>
-                    <a href="tel:${branch.phoneClean}" class="text-brand-red font-bold hover:underline">${branch.phone}</a>
-                  </div>
-                  <div>
-                    <span class="text-slate-400 block text-[10px] uppercase">Дополнительный:</span>
-                    <a href="tel:${branch.phoneAltClean}" class="text-slate-700 font-bold hover:underline">${branch.phoneAlt}</a>
-                  </div>
-                </div>
-                <div>
-                  <span class="text-slate-400 font-mono block text-[10px] uppercase">Зоны доставки:</span>
-                  <span class="text-slate-600">${branch.zones} (доставка от ${branch.freeDeliveryFrom} ₽ бесплатно, иначе ${branch.deliveryCost} ₽)</span>
-                </div>
+              <div class="text-xs space-y-1.5 pt-2 border-t border-gray-200/70">
+                <div><span class="text-muted">Адрес:</span> <span class="text-ink font-medium">${branch.address}</span></div>
+                <div><span class="text-muted">Телефон:</span> <a href="tel:${branch.phoneClean}" class="text-accent font-semibold">${branch.phone}</a> / <a href="tel:${branch.phoneAltClean}" class="text-ink">${branch.phoneAlt}</a></div>
+                <div class="text-muted">Зоны: ${branch.zones}</div>
               </div>
             </div>
-
-            <div class="pt-3 border-t border-slate-100 flex items-center gap-2 font-mono text-xs">
+            <div class="flex items-center gap-2 text-xs">
               ${isCurrent ? `
-                <div class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold text-center">
-                  ✓ Выбран для заказов
-                </div>
+                <div class="flex-1 py-2.5 rounded-full bg-white text-ink font-semibold text-center">Выбран</div>
               ` : `
-                <button onclick="switchBranch('${branch.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold transition-all text-center shadow-xs">
-                  Выбрать этот филиал
-                </button>
+                <button onclick="switchBranch('${branch.id}')" class="flex-1 py-2.5 rounded-full bg-ink text-white font-semibold text-center">Выбрать филиал</button>
               `}
-              <a href="${branch.mapUrl}" target="_blank" rel="noopener" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold border border-slate-200 transition-colors text-center shrink-0">
-                Карта ↗
-              </a>
+              <a href="${branch.mapUrl}" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-full bg-white text-ink font-medium text-center">Карта &nearr;</a>
             </div>
           </div>
         `;
       }).join('');
     }
 
-    // --- 2. MENU DATABASE (18 DISHES WITH LOCAL HIGH-RES PHOTOS) ---
     const PRODUCTS = [
   {
     "id": 1,
@@ -1852,23 +1325,10 @@
     let currentCategory = 'all';
     let searchQuery = '';
 
-        function getProductBadgeHtml(badge) {
-      if (!badge) return '';
-      let badgeClasses = 'bg-slate-900/85 text-white';
-      if (badge === 'Хит' || badge === 'Топ') {
-        badgeClasses = 'bg-brand-red text-white shadow-xs';
-      } else if (badge === 'Новинка') {
-        badgeClasses = 'bg-emerald-600 text-white shadow-xs';
-      } else if (badge === 'Выгодно' || badge === 'Любимое' || badge === 'Любимая' || badge === 'Хруст') {
-        badgeClasses = 'bg-amber-500 text-white shadow-xs';
-      } else if (badge === 'Премиум' || badge === 'Шеф-выбор' || badge === 'Оригинал') {
-        badgeClasses = 'bg-violet-600 text-white shadow-xs';
-      } else if (badge === 'Горячий' || badge === 'Острый' || badge === 'Сытная' || badge === 'Классика') {
-        badgeClasses = 'bg-orange-500 text-white shadow-xs';
-      } else if (badge === 'Макси') {
-        badgeClasses = 'bg-blue-600 text-white shadow-xs';
-      }
-      return `<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] sm:text-[11px] font-bold tracking-wide uppercase backdrop-blur-md shadow-xs ${badgeClasses}">${badge}</span>`;
+    function getBadgeClass(badge) {
+      if (badge === 'Хит' || badge === 'Топ') return 'bg-accent text-white';
+      if (badge === 'Новинка') return 'bg-ink text-white';
+      return 'bg-white/95 text-ink';
     }
 
     function renderProducts() {
@@ -1879,13 +1339,13 @@
 
       const filtered = PRODUCTS.filter(p => {
         const matchesCat = currentCategory === 'all' || p.category === currentCategory;
-        const matchesSearch = !searchQuery || 
-          p.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
+        const matchesSearch = !searchQuery ||
+          p.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
           p.desc.toLowerCase().includes(searchQuery.toLowerCase());
         return matchesCat && matchesSearch;
       });
 
-      if (counter) counter.textContent = `Показано: ${filtered.length} из ${PRODUCTS.length}`;
+      if (counter) counter.textContent = `${filtered.length} из ${PRODUCTS.length}`;
 
       if (filtered.length === 0) {
         container.innerHTML = '';
@@ -1898,95 +1358,65 @@
       container.innerHTML = filtered.map(item => {
         const inCartQty = cart.getItemQty(item.id);
         return `
-          <div class="card-tap bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-[0_3px_12px_rgba(217,119,6,0.04)] hover:shadow-[0_12px_28px_rgba(217,119,6,0.12)] hover:border-amber-400/60 flex flex-col justify-between overflow-hidden group">
-            
-            <!-- Image Area with Badges & Click to modal -->
-            <div onclick="openProductModal(${item.id})" class="relative aspect-[4/3] w-full overflow-hidden bg-slate-100 cursor-pointer">
-              <img src="${item.img}?v=7" alt="${item.title}" loading="lazy" decoding="async" onerror="this.src='assets/images/philadelphia.jpg'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
-              ${getProductBadgeHtml(item.badge)}
-              <span class="absolute bottom-1.5 right-1.5 sm:bottom-2.5 sm:right-2.5 px-2 py-0.5 rounded-full bg-slate-950/75 backdrop-blur-md text-white font-medium text-[9px] sm:text-[11px] tracking-tight shadow-xs">
-                ${item.weight}
-              </span>
-            </div>
-
-            <!-- Content Area -->
-            <div class="p-2.5 sm:p-4 md:p-5 flex-1 flex flex-col justify-between space-y-1.5 sm:space-y-3">
-              <div onclick="openProductModal(${item.id})" class="cursor-pointer space-y-1">
-                <h3 class="font-heading font-black text-xs sm:text-base md:text-lg text-slate-900 group-hover:text-brand-red transition-colors duration-200 line-clamp-1 sm:line-clamp-2 leading-snug" title="${item.title}">
-                  ${item.title}
-                </h3>
-                <p class="text-[11px] sm:text-xs text-slate-500 line-clamp-2 leading-tight hidden xs:block min-h-0 sm:min-h-[2.2rem]">
-                  ${item.desc}
-                </p>
+          <article class="flex flex-col justify-between">
+            <div>
+              <div onclick="openProductModal(${item.id})" class="relative aspect-square w-full overflow-hidden rounded-2xl bg-pill cursor-pointer group">
+                <img src="${item.img}?v=9" alt="${item.title}" loading="eager" decoding="async" onerror="this.src='assets/images/philadelphia.jpg'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                ${item.badge ? `<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wide ${getBadgeClass(item.badge)}">${item.badge}</span>` : ''}
               </div>
 
-              <!-- Price & Stepper CTA -->
-              <div class="pt-2 sm:pt-3 border-t border-slate-100 flex items-center justify-between gap-1 sm:gap-2 mt-auto">
-                <div class="font-heading font-extrabold text-sm sm:text-lg md:text-xl text-slate-900 tracking-tight whitespace-nowrap">
-                  ${item.price} <span class="text-[10px] sm:text-xs font-semibold text-slate-400">₽</span>
-                </div>
-
-                <!-- Add Button or Stepper -->
-                <div>
-                  ${inCartQty === 0 ? `
-                    <button onclick="cart.addItem(${item.id}); event.stopPropagation();" class="h-8 sm:min-h-[38px] px-2.5 sm:px-3.5 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold text-xs shadow-xs hover:shadow-brand-red active:scale-95 transition-all flex items-center justify-center gap-1 whitespace-nowrap" title="Добавить в корзину">
-                      <span class="hidden sm:inline">В корзину</span>
-                      <svg class="w-3.5 h-3.5 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
-                    </button>
-                  ` : `
-                    <div class="flex items-center gap-0.5 sm:gap-1 bg-stone-100 p-0.5 sm:p-1 rounded-xl border border-stone-200">
-                      <button onclick="cart.decreaseItem(${item.id}); event.stopPropagation();" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-white hover:bg-stone-200 text-stone-800 font-bold text-sm sm:text-base flex items-center justify-center transition-colors shadow-2xs active:scale-90 touch-manipulation">
-                        &minus;
-                      </button>
-                      <span class="font-mono font-bold text-xs sm:text-sm px-1 sm:px-2 text-stone-900 min-w-[18px] sm:min-w-[22px] text-center">${inCartQty}</span>
-                      <button onclick="cart.addItem(${item.id}); event.stopPropagation();" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-red hover:bg-brand-redDark text-white font-bold text-sm sm:text-base flex items-center justify-center transition-colors shadow-2xs active:scale-90 touch-manipulation">
-                        +
-                      </button>
-                    </div>
-                  `}
-                </div>
+              <div onclick="openProductModal(${item.id})" class="cursor-pointer mt-2.5 space-y-0.5">
+                <h3 class="font-bold text-sm sm:text-[15px] text-ink leading-snug line-clamp-1" title="${item.title}">${item.title}</h3>
+                <div class="text-xs text-muted">${item.weight}</div>
+                <p class="text-xs text-muted line-clamp-2 leading-relaxed pt-0.5">${item.desc}</p>
               </div>
-
             </div>
 
-          </div>
+            <div class="mt-3">
+              ${inCartQty === 0 ? `
+                <button onclick="cart.addItem(${item.id}); event.stopPropagation();" class="h-9 px-4 rounded-full bg-pill hover:bg-pillHover text-ink font-semibold text-xs inline-flex items-center gap-1.5 transition-colors tabular-nums">
+                  <span>${item.price} ₽</span>
+                  <span class="text-muted">&rarr;</span>
+                </button>
+              ` : `
+                <div class="inline-flex items-center bg-ink text-white rounded-full h-9 px-1">
+                  <button onclick="cart.decreaseItem(${item.id}); event.stopPropagation();" class="w-7 h-7 rounded-full hover:bg-white/15 flex items-center justify-center font-semibold text-sm">&minus;</button>
+                  <span class="font-semibold text-xs px-2 tabular-nums">${inCartQty}</span>
+                  <button onclick="cart.addItem(${item.id}); event.stopPropagation();" class="w-7 h-7 rounded-full hover:bg-white/15 flex items-center justify-center font-semibold text-sm">+</button>
+                </div>
+              `}
+            </div>
+          </article>
         `;
       }).join('');
     }
 
     function filterCategory(cat) {
       currentCategory = cat;
-      document.querySelectorAll('.category-pill').forEach(btn => {
-        if (btn.dataset.cat === cat) {
-          btn.classList.add('active');
-        } else {
-          btn.classList.remove('active');
-        }
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.cat === cat);
       });
 
       const heading = document.getElementById('activeCategoryHeading');
       const catNames = {
-        all: 'Все блюда меню',
-        sets: 'Сеты и наборы роллов',
-        rolls: 'Классические, запеченные и темпурные роллы',
-        pizza: 'Итальянская пицца из печи (32 см)',
-        burgers: 'Сочные авторские бургеры',
-        wok: 'WOK лапша и китайская кухня',
-        snacks: 'Горячие хрустящие закуски',
-        drinks: 'Натуральные морсы и напитки'
+        all: 'Меню',
+        sets: 'Сеты',
+        combo: 'Комбо-наборы',
+        rolls: 'Роллы и суши',
+        pizza: 'Пицца (32 см)',
+        burgers: 'Бургеры',
+        wok: 'WOK и горячее',
+        snacks: 'Закуски',
+        drinks: 'Напитки'
       };
-      if (heading) heading.textContent = catNames[cat] || 'Каталог блюд';
-
+      if (heading) heading.textContent = catNames[cat] || 'Меню';
       renderProducts();
     }
 
     function handleMenuSearch(val) {
       searchQuery = val.trim();
       const clearBtn = document.getElementById('clearSearchBtn');
-      if (clearBtn) {
-        if (searchQuery) clearBtn.classList.remove('hidden');
-        else clearBtn.classList.add('hidden');
-      }
+      if (clearBtn) clearBtn.classList.toggle('hidden', !searchQuery);
       renderProducts();
     }
 
@@ -1999,20 +1429,19 @@
       renderProducts();
     }
 
-    // --- 3. SHOPPING CART ENGINE (WITH BONUS GIFTS, PACKAGING & BIRTHDAY) ---
     class Cart {
       constructor() {
         this.items = JSON.parse(localStorage.getItem('sushimania03_cart') || '[]');
         this.orderType = localStorage.getItem('sushimania03_order_type') || 'delivery';
         this.isBirthday = false;
-        this.packagingFee = 20; // Фиксированный сервисный сбор упаковки (как в VK)
+        this.packagingFee = 20;
       }
 
       save() {
         localStorage.setItem('sushimania03_cart', JSON.stringify(this.items));
         localStorage.setItem('sushimania03_order_type', this.orderType);
         this.updateUI();
-        renderProducts(); // Refresh in-card steppers
+        renderProducts();
       }
 
       addItem(productId) {
@@ -2033,7 +1462,7 @@
           }
         }
         this.save();
-        showToast('Товар добавлен в корзину', 'success');
+        showToast('Добавлено в корзину', 'success');
       }
 
       decreaseItem(productId) {
@@ -2044,11 +1473,6 @@
             this.items = this.items.filter(i => i.id !== productId);
           }
         }
-        this.save();
-      }
-
-      removeItem(productId) {
-        this.items = this.items.filter(i => i.id !== productId);
         this.save();
       }
 
@@ -2082,7 +1506,7 @@
         document.getElementById('cartDrawer').classList.add('translate-x-full');
         setTimeout(() => {
           document.getElementById('cartDrawerBackdrop').classList.add('hidden');
-        }, 250);
+        }, 200);
       }
 
       getSubtotal() {
@@ -2098,46 +1522,35 @@
         const subtotal = this.getSubtotal();
         const count = this.getTotalCount();
 
-        // 1. Header and Mobile Bar Cart Summaries
         const badge = document.getElementById('cartBadgeCount');
         const headerSum = document.getElementById('cartHeaderSum');
         const mobSum = document.getElementById('mobileBottomCartSum');
+        const mobBar = document.getElementById('mobileFloatingCart');
+        const mobBadge = document.getElementById('mobileCartCountBadge');
 
         if (badge) {
-          if (count > 0) {
-            badge.textContent = count;
-            badge.classList.remove('hidden');
-          } else {
-            badge.classList.add('hidden');
-          }
+          badge.textContent = count;
+          badge.classList.toggle('hidden', count === 0);
         }
         if (headerSum) headerSum.textContent = `${subtotal} ₽`;
         if (mobSum) mobSum.textContent = `${subtotal} ₽`;
+        if (mobBadge) mobBadge.textContent = count;
+        if (mobBar) mobBar.classList.toggle('hidden', count === 0);
 
-        // 2. Tabs State
         const tabDel = document.getElementById('tabDelivery');
         const tabPick = document.getElementById('tabPickup');
         const addrBlock = document.getElementById('custAddressBlock');
 
         if (this.orderType === 'delivery') {
-          if (tabDel) {
-            tabDel.className = 'py-2 rounded-lg bg-white text-slate-900 shadow-xs font-bold transition-all';
-          }
-          if (tabPick) {
-            tabPick.className = 'py-2 rounded-lg text-slate-600 hover:text-slate-900 transition-all';
-          }
+          if (tabDel) tabDel.className = 'py-2 rounded-full bg-ink text-white font-semibold transition-colors';
+          if (tabPick) tabPick.className = 'py-2 rounded-full text-muted hover:text-ink font-medium transition-colors';
           if (addrBlock) addrBlock.classList.remove('hidden');
         } else {
-          if (tabDel) {
-            tabDel.className = 'py-2 rounded-lg text-slate-600 hover:text-slate-900 transition-all';
-          }
-          if (tabPick) {
-            tabPick.className = 'py-2 rounded-lg bg-white text-slate-900 shadow-xs font-bold transition-all';
-          }
+          if (tabDel) tabDel.className = 'py-2 rounded-full text-muted hover:text-ink font-medium transition-colors';
+          if (tabPick) tabPick.className = 'py-2 rounded-full bg-ink text-white font-semibold transition-colors';
           if (addrBlock) addrBlock.classList.add('hidden');
         }
 
-        // 3. Progress Bar toward Free Delivery and Gifts
         const fill = document.getElementById('cartProgressBarFill');
         const pLabel = document.getElementById('progressBarLabel');
         const pVal = document.getElementById('progressBarValue');
@@ -2148,11 +1561,8 @@
         const gift2Threshold = 3000;
 
         let target = freeThreshold;
-        if (subtotal >= freeThreshold && subtotal < gift1Threshold) {
-          target = gift1Threshold;
-        } else if (subtotal >= gift1Threshold && subtotal < gift2Threshold) {
-          target = gift2Threshold;
-        }
+        if (subtotal >= freeThreshold && subtotal < gift1Threshold) target = gift1Threshold;
+        else if (subtotal >= gift1Threshold && subtotal < gift2Threshold) target = gift2Threshold;
 
         const pct = Math.min(100, Math.round((subtotal / target) * 100));
         if (fill) fill.style.width = `${pct}%`;
@@ -2160,131 +1570,98 @@
         if (subtotal < freeThreshold) {
           if (pLabel) pLabel.textContent = 'До бесплатной доставки:';
           if (pVal) pVal.textContent = `${freeThreshold - subtotal} ₽`;
-          if (pNext) pNext.textContent = `Добавьте ещё на ${freeThreshold - subtotal} ₽, и доставка будет бесплатной!`;
+          if (pNext) pNext.textContent = `Добавьте ещё на ${freeThreshold - subtotal} ₽ для бесплатной доставки.`;
         } else if (subtotal < gift1Threshold) {
           if (pLabel) pLabel.textContent = 'До подарка (Ролл Темпура):';
           if (pVal) pVal.textContent = `${gift1Threshold - subtotal} ₽`;
-          if (pNext) pNext.innerHTML = 'Доставка бесплатна! Добавьте на <strong>' + (gift1Threshold - subtotal) + ' ₽</strong> для подарка!';
+          if (pNext) pNext.textContent = `Доставка бесплатна. Ещё ${gift1Threshold - subtotal} ₽ до подарка.`;
         } else if (subtotal < gift2Threshold) {
           if (pLabel) pLabel.textContent = 'До подарка (Мини-пицца):';
           if (pVal) pVal.textContent = `${gift2Threshold - subtotal} ₽`;
-          if (pNext) pNext.innerHTML = 'Ролл «Калифорния Темпура» добавлен! Добавьте на <strong>' + (gift2Threshold - subtotal) + ' ₽</strong> для пиццы!';
+          if (pNext) pNext.textContent = `Ролл в подарок добавлен. Ещё ${gift2Threshold - subtotal} ₽ до мини-пиццы.`;
         } else {
-          if (pLabel) pLabel.textContent = 'Все подарки получены!';
-          if (pVal) pVal.textContent = 'МАКСИМУМ';
-          if (pNext) pNext.textContent = 'Вам начислены все бонусы: бесплатная доставка + Ролл + Мини-пицца!';
+          if (pLabel) pLabel.textContent = 'Максимум бонусов:';
+          if (pVal) pVal.textContent = 'Выполнено';
+          if (pNext) pNext.textContent = 'Бесплатная доставка, ролл «Калифорния Темпура» и мини-пицца.';
         }
 
-        // 4. Cart Items List Rendering
         const itemsList = document.getElementById('cartItemsList');
         const emptyState = document.getElementById('cartEmptyState');
         const footer = document.getElementById('cartDrawerFooter');
         const birthdayBlock = document.getElementById('cartBirthdayBlock');
         const custForm = document.getElementById('cartCustomerForm');
 
-        if (this.items.length === 0) {
+        const isEmpty = this.items.length === 0;
+        if (emptyState) emptyState.classList.toggle('hidden', !isEmpty);
+        if (footer) footer.classList.toggle('hidden', isEmpty);
+        if (birthdayBlock) birthdayBlock.classList.toggle('hidden', isEmpty);
+        if (custForm) custForm.classList.toggle('hidden', isEmpty);
+
+        if (isEmpty) {
           if (itemsList) itemsList.innerHTML = '';
-          if (emptyState) emptyState.classList.remove('hidden');
-          if (footer) footer.classList.add('hidden');
-          if (birthdayBlock) birthdayBlock.classList.add('hidden');
-          if (custForm) custForm.classList.add('hidden');
           return;
         }
 
-        if (emptyState) emptyState.classList.add('hidden');
-        if (footer) footer.classList.remove('hidden');
-        if (birthdayBlock) birthdayBlock.classList.remove('hidden');
-        if (custForm) custForm.classList.remove('hidden');
-
         let itemsHtml = this.items.map(item => `
-          <div class="flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-slate-50 border border-slate-200">
-            <img src="${item.img}" alt="${item.title}" class="w-12 h-12 rounded-xl object-cover shrink-0 bg-slate-200">
+          <div class="flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-pill/60">
+            <img src="${item.img}" alt="${item.title}" class="w-12 h-12 rounded-xl object-cover shrink-0 bg-pill">
             <div class="flex-1 min-w-0">
-              <div class="font-heading font-bold text-xs text-slate-900 truncate">${item.title}</div>
-              <div class="text-[11px] font-mono text-slate-500">${item.price} ₽ &times; ${item.qty}</div>
+              <div class="font-semibold text-xs text-ink truncate">${item.title}</div>
+              <div class="text-[11px] text-muted tabular-nums">${item.price} ₽ &times; ${item.qty}</div>
             </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button onclick="cart.decreaseItem(${item.id})" class="w-6 h-6 rounded-lg bg-white border border-slate-200 text-slate-700 flex items-center justify-center font-bold text-xs shadow-2xs">
-                &minus;
-              </button>
-              <span class="font-mono font-bold text-xs w-4 text-center text-slate-900">${item.qty}</span>
-              <button onclick="cart.addItem(${item.id})" class="w-6 h-6 rounded-lg bg-brand-red text-white flex items-center justify-center font-bold text-xs shadow-2xs">
-                +
-              </button>
+            <div class="flex items-center gap-1 shrink-0 bg-white rounded-full p-0.5">
+              <button onclick="cart.decreaseItem(${item.id})" class="w-7 h-7 rounded-full hover:bg-pill text-ink flex items-center justify-center font-semibold text-xs">&minus;</button>
+              <span class="font-semibold text-xs w-5 text-center text-ink tabular-nums">${item.qty}</span>
+              <button onclick="cart.addItem(${item.id})" class="w-7 h-7 rounded-full bg-ink text-white flex items-center justify-center font-semibold text-xs">+</button>
             </div>
           </div>
         `).join('');
 
-        // Add bonus free items if eligible
         if (subtotal >= gift1Threshold) {
           itemsHtml += `
-            <div class="flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-red-50 border border-red-200">
-              <div class="w-7 h-7 rounded-lg bg-brand-red text-white flex items-center justify-center shrink-0 font-bold text-xs">✓</div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#FFF6D6]">
               <div class="flex-1 min-w-0">
-                <div class="font-heading font-bold text-xs text-brand-red">БОНУС: Ролл «Калифорния Темпура»</div>
-                <div class="text-[10px] text-red-600 font-mono">Подарок к заказу от 1 500 ₽</div>
+                <div class="font-semibold text-xs text-ink">Бонус: Ролл «Калифорния Темпура»</div>
+                <div class="text-[11px] text-muted">Подарок от 1 500 ₽</div>
               </div>
-              <span class="font-mono font-bold text-xs text-emerald-700 px-2 py-0.5 rounded-md bg-emerald-100">0 ₽</span>
+              <span class="font-semibold text-xs text-accent">0 ₽</span>
             </div>
           `;
         }
         if (subtotal >= gift2Threshold) {
           itemsHtml += `
-            <div class="flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-amber-50 border border-amber-200">
-              <div class="w-7 h-7 rounded-lg bg-amber-500 text-white flex items-center justify-center shrink-0 font-bold text-xs">✓</div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-[#FFF6D6]">
               <div class="flex-1 min-w-0">
-                <div class="font-heading font-bold text-xs text-amber-900">БОНУС: Мини-пицца «Сырный Цыпленок»</div>
-                <div class="text-[10px] text-amber-700 font-mono">Подарок к заказу от 3 000 ₽</div>
+                <div class="font-semibold text-xs text-ink">Бонус: Мини-пицца «Сырный Цыпленок»</div>
+                <div class="text-[11px] text-muted">Подарок от 3 000 ₽</div>
               </div>
-              <span class="font-mono font-bold text-xs text-emerald-700 px-2 py-0.5 rounded-md bg-emerald-100">0 ₽</span>
+              <span class="font-semibold text-xs text-accent">0 ₽</span>
             </div>
           `;
         }
 
         if (itemsList) itemsList.innerHTML = itemsHtml;
 
-        // 5. Calculations Breakdown
-        let discount = 0;
-        if (this.isBirthday) {
-          discount = Math.round(subtotal * 0.15);
-        }
-
-        let deliveryCost = 0;
-        if (this.orderType === 'delivery') {
-          if (subtotal < branch.freeDeliveryFrom) {
-            deliveryCost = branch.deliveryCost;
-          }
-        }
-
+        let discount = this.isBirthday ? Math.round(subtotal * 0.15) : 0;
+        let deliveryCost = (this.orderType === 'delivery' && subtotal < branch.freeDeliveryFrom) ? branch.deliveryCost : 0;
         const total = Math.max(0, subtotal - discount) + this.packagingFee + deliveryCost;
 
         document.getElementById('summarySubtotal').textContent = `${subtotal} ₽`;
-        
+
         const discRow = document.getElementById('summaryDiscountRow');
         const discVal = document.getElementById('summaryDiscount');
         if (discRow && discVal) {
-          if (this.isBirthday && discount > 0) {
-            discRow.classList.remove('hidden');
-            discVal.textContent = `-${discount} ₽`;
-          } else {
-            discRow.classList.add('hidden');
-          }
+          discRow.classList.toggle('hidden', !(this.isBirthday && discount > 0));
+          discVal.textContent = `-${discount} ₽`;
         }
 
         document.getElementById('summaryPackage').textContent = `${this.packagingFee} ₽`;
 
         const delivLabel = document.getElementById('summaryDelivery');
         if (delivLabel) {
-          if (this.orderType === 'pickup') {
-            delivLabel.textContent = 'Самовывоз (0 ₽)';
-            delivLabel.className = 'font-mono font-semibold text-slate-600';
-          } else if (deliveryCost === 0) {
-            delivLabel.textContent = 'Бесплатно';
-            delivLabel.className = 'font-mono font-semibold text-emerald-600';
-          } else {
-            delivLabel.textContent = `${deliveryCost} ₽`;
-            delivLabel.className = 'font-mono font-semibold text-slate-800';
-          }
+          if (this.orderType === 'pickup') delivLabel.textContent = 'Самовывоз (0 ₽)';
+          else if (deliveryCost === 0) delivLabel.textContent = 'Бесплатно';
+          else delivLabel.textContent = `${deliveryCost} ₽`;
         }
 
         document.getElementById('summaryTotal').textContent = `${total} ₽`;
@@ -2302,78 +1679,48 @@
         const comment = document.getElementById('custComment')?.value.trim() || '';
         const payment = document.getElementById('custPayment')?.selectedOptions[0]?.text || '';
 
-        let discount = 0;
-        if (this.isBirthday) discount = Math.round(subtotal * 0.15);
-
-        let deliveryCost = 0;
-        if (this.orderType === 'delivery' && subtotal < branch.freeDeliveryFrom) {
-          deliveryCost = branch.deliveryCost;
-        }
+        let discount = this.isBirthday ? Math.round(subtotal * 0.15) : 0;
+        let deliveryCost = (this.orderType === 'delivery' && subtotal < branch.freeDeliveryFrom) ? branch.deliveryCost : 0;
         const total = (subtotal - discount) + this.packagingFee + deliveryCost;
 
-        let msg = `ЗАКАЗ: СУШИМАНИЯ 03
-`;
-        msg += `Филиал: ${branch.name} (${branch.city})
-`;
-        msg += `--------------------------------
-`;
-        msg += `Клиент: ${name}
-`;
-        msg += `Телефон: ${phone}
-`;
-        msg += `Тип получения: ${this.orderType === 'delivery' ? 'КУРЬЕРСКАЯ ДОСТАВКА' : 'САМОВЫВОЗ'}
-`;
-        
+        let msg = `ЗАКАЗ: СУШИМАНИЯ 03\n`;
+        msg += `Филиал: ${branch.name} (${branch.city})\n`;
+        msg += `--------------------------------\n`;
+        msg += `Клиент: ${name}\n`;
+        msg += `Телефон: ${phone}\n`;
+        msg += `Получение: ${this.orderType === 'delivery' ? 'ДОСТАВКА' : 'САМОВЫВОЗ'}\n`;
+
         if (this.orderType === 'delivery') {
-          msg += `Адрес доставки: ${branch.cityName}, ${address}
-`;
+          msg += `Адрес: ${branch.cityName}, ${address}\n`;
           if (apt || entrance || floor) {
-            msg += `Детали: кв. ${apt || '-'}, под. ${entrance || '-'}, эт. ${floor || '-'}
-`;
+            msg += `Детали: кв. ${apt || '-'}, под. ${entrance || '-'}, эт. ${floor || '-'}\n`;
           }
         } else {
-          msg += `Пункт выдачи: ${branch.address}
-`;
+          msg += `Пункт выдачи: ${branch.address}\n`;
         }
 
-        msg += `Способ оплаты: ${payment}
-`;
-        if (comment) msg += `Комментарий: ${comment}
-`;
-        msg += `--------------------------------
-`;
-        msg += `СОСТАВ ЗАКАЗА:
-`;
+        msg += `Оплата: ${payment}\n`;
+        if (comment) msg += `Комментарий: ${comment}\n`;
+        msg += `--------------------------------\n`;
+        msg += `СОСТАВ ЗАКАЗА:\n`;
 
         this.items.forEach((item, i) => {
-          msg += `${i + 1}. ${item.title} — ${item.qty} шт × ${item.price} ₽ = ${item.qty * item.price} ₽
-`;
+          msg += `${i + 1}. ${item.title} — ${item.qty} шт × ${item.price} ₽ = ${item.qty * item.price} ₽\n`;
         });
 
-        if (subtotal >= 1500) msg += `БОНУС: Ролл «Калифорния Темпура» (0 ₽)
-`;
-        if (subtotal >= 3000) msg += `БОНУС: Мини-пицца «Сырный Цыпленок» (0 ₽)
-`;
-        if (this.isBirthday) msg += `СКИДКА ИМЕНИННИКА 15%: -${discount} ₽
-`;
+        if (subtotal >= 1500) msg += `БОНУС: Ролл «Калифорния Темпура» (0 ₽)\n`;
+        if (subtotal >= 3000) msg += `БОНУС: Мини-пицца «Сырный Цыпленок» (0 ₽)\n`;
+        if (this.isBirthday) msg += `СКИДКА ИМЕНИННИКА 15%: -${discount} ₽\n`;
 
-        msg += `Упаковка блюд: 20 ₽
-`;
-        msg += `Доставка: ${deliveryCost === 0 ? 'Бесплатно' : deliveryCost + ' ₽'}
-`;
-        msg += `================================
-`;
-        msg += `ИТОГО К ОПЛАТЕ: ${total} ₽
-`;
-
+        msg += `Упаковка: 20 ₽\n`;
+        msg += `Доставка: ${deliveryCost === 0 ? 'Бесплатно' : deliveryCost + ' ₽'}\n`;
+        msg += `================================\n`;
+        msg += `ИТОГО: ${total} ₽\n`;
         return msg;
       }
 
       checkoutWhatsApp() {
-        if (this.items.length === 0) {
-          showToast('Корзина пуста', 'error');
-          return;
-        }
+        if (this.items.length === 0) { showToast('Корзина пуста', 'error'); return; }
         const branch = getActiveBranch();
         const text = encodeURIComponent(this.buildOrderText());
         const phone = branch.phoneClean.replace('+', '');
@@ -2381,57 +1728,43 @@
       }
 
       checkoutTelegram() {
-        if (this.items.length === 0) {
-          showToast('Корзина пуста', 'error');
-          return;
-        }
+        if (this.items.length === 0) { showToast('Корзина пуста', 'error'); return; }
         const text = encodeURIComponent(this.buildOrderText());
         window.open(`https://t.me/share/url?url=&text=${text}`, '_blank');
       }
 
       copyReceipt() {
-        if (this.items.length === 0) {
-          showToast('Корзина пуста', 'error');
-          return;
-        }
-        const text = this.buildOrderText();
-        navigator.clipboard.writeText(text).then(() => {
-          showToast('Чек скопирован в буфер обмена!', 'success');
+        if (this.items.length === 0) { showToast('Корзина пуста', 'error'); return; }
+        navigator.clipboard.writeText(this.buildOrderText()).then(() => {
+          showToast('Чек скопирован', 'success');
         }).catch(() => {
-          showToast('Не удалось скопировать чек', 'error');
+          showToast('Не удалось скопировать', 'error');
         });
       }
     }
 
     const cart = new Cart();
 
-    // --- 4. HEADER DELIVERY TOGGLES ---
     function setHeaderDeliveryMode(mode) {
       cart.setOrderType(mode);
       const bDel = document.getElementById('headerTabDelivery');
       const bPick = document.getElementById('headerTabPickup');
-      const addr = document.getElementById('headerAddressText');
-      const branch = getActiveBranch();
-
       if (mode === 'delivery') {
-        if (bDel) bDel.className = 'px-2.5 py-1 rounded-lg font-bold bg-brand-red text-white transition-all whitespace-nowrap shadow-xs';
-        if (bPick) bPick.className = 'px-2.5 py-1 rounded-lg font-medium text-slate-600 hover:text-brand-dark transition-all whitespace-nowrap';
-        if (addr) addr.textContent = `${branch.cityName}, ${branch.shortAddress}`;
+        if (bDel) bDel.className = 'py-2 rounded-full bg-ink text-white text-xs font-semibold transition-all';
+        if (bPick) bPick.className = 'py-2 rounded-full text-muted hover:text-ink text-xs font-medium transition-all';
       } else {
-        if (bDel) bDel.className = 'px-2.5 py-1 rounded-lg font-medium text-slate-600 hover:text-brand-dark transition-all whitespace-nowrap';
-        if (bPick) bPick.className = 'px-2.5 py-1 rounded-lg font-bold bg-brand-red text-white transition-all whitespace-nowrap shadow-xs';
-        if (addr) addr.textContent = branch.shortAddress;
+        if (bDel) bDel.className = 'py-2 rounded-full text-muted hover:text-ink text-xs font-medium transition-all';
+        if (bPick) bPick.className = 'py-2 rounded-full bg-ink text-white text-xs font-semibold transition-all';
       }
     }
 
-    // --- 5. ROUTING & SPA PAGES ---
     function navigateTo(pageId) {
       if (pageId === 'menu') {
         navigateTo('home');
         setTimeout(() => {
-          const el = document.getElementById('stickyCategories') || document.getElementById('catalogHeader');
+          const el = document.getElementById('stickyCategories');
           if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }, 50);
+        }, 40);
         return;
       }
       if (pageId === 'promos') {
@@ -2439,58 +1772,37 @@
         setTimeout(() => {
           const el = document.getElementById('promoOffersSection');
           if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }, 50);
+        }, 40);
         return;
       }
 
-      document.querySelectorAll('.page-view').forEach(view => {
-        view.classList.remove('active-view');
-        view.classList.add('hidden-view');
-      });
-
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active-view'));
       const target = document.getElementById(`view-${pageId}`);
-      if (target) {
-        target.classList.remove('hidden-view');
-        target.classList.add('active-view');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-
-      document.querySelectorAll('.desktop-nav-link').forEach(link => {
-        if (link.dataset.nav === pageId) {
-          link.classList.add('active');
-        } else {
-          link.classList.remove('active');
-        }
-      });
-
-      window.location.hash = `/${pageId}`;
+      if (target) target.classList.add('active-view');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-
-    // --- 6. PRODUCT MODAL DETAILS ---
-    let currentModalProductId = null;
 
     function openProductModal(productId) {
       const product = PRODUCTS.find(p => p.id === productId);
       if (!product) return;
 
-      currentModalProductId = productId;
-      document.getElementById('modalProductImg').src = product.img + '?v=7';
+      document.getElementById('modalProductImg').src = product.img;
+      document.getElementById('modalProductImg').alt = product.title;
       document.getElementById('modalProductTitle').textContent = product.title;
-      document.getElementById('modalProductPrice').textContent = `${product.price} ₽`;
       document.getElementById('modalProductWeight').textContent = product.weight;
       document.getElementById('modalProductDesc').textContent = product.desc;
 
       const badge = document.getElementById('modalProductBadge');
       if (product.badge) {
         badge.textContent = product.badge;
-        badge.className = `absolute bottom-3 left-3 px-2.5 py-1 rounded-lg font-mono text-[10px] font-bold uppercase shadow-sm ${product.badgeColor}`;
         badge.classList.remove('hidden');
       } else {
         badge.classList.add('hidden');
       }
 
-      const addBtn = document.getElementById('modalProductAddBtn');
-      addBtn.onclick = () => {
+      const btn = document.getElementById('modalProductAddBtn');
+      btn.textContent = `Добавить за ${product.price} ₽`;
+      btn.onclick = () => {
         cart.addItem(product.id);
         closeProductModal();
       };
@@ -2502,27 +1814,26 @@
       document.getElementById('productModal').classList.add('hidden');
     }
 
-    // --- 7. STORIES MODAL (BONUSES / PROMOS) ---
     const PROMO_DATA = {
       gift1500: {
         badge: 'Подарок к заказу',
         condition: 'от 1 500 ₽',
         title: 'Ролл «Темпура» в подарок',
-        desc: 'При заказе блюд от 1 500 ₽ вы получаете наш фирменный горячий ролл «Темпура» в подарок! Свежий лосось, нежный сыр cremette и хрустящая панировка.',
+        desc: 'При заказе от 1 500 ₽ вы получаете фирменный горячий ролл «Темпура» бесплатно.',
         rules: [
           'Сумма блюд в корзине должна составлять не менее 1 500 ₽.',
-          'Подарок автоматически подтверждается оператором при оформлении.',
+          'Подарок подтверждается оператором при оформлении.',
           'Действует на доставку и самовывоз в Кяхте и Сотниково.'
         ]
       },
       gift3000: {
-        badge: 'Супер-бонус',
+        badge: 'Бонус к заказу',
         condition: 'от 3 000 ₽',
         title: 'Мини-пицца в подарок',
-        desc: 'При заказе от 3 000 ₽ мы дарим аппетитную горячую пиццу «Сырный Цыпленок» с сочным куриным филе, моцареллой и фирменным сырным соусом!',
+        desc: 'При заказе от 3 000 ₽ дарим горячую мини-пиццу «Сырный Цыпленок».',
         rules: [
           'Сумма блюд в корзине от 3 000 ₽.',
-          'Выпекается горячей специально к вашему заказу.',
+          'Выпекается к вашему заказу.',
           'Действует во всех филиалах сети.'
         ]
       },
@@ -2530,73 +1841,69 @@
         badge: 'Именинникам',
         condition: 'Скидка 15%',
         title: 'Скидка 15% на День Рождения',
-        desc: 'Отмечайте праздник вместе с СушиМанией! Дарим 15% скидку на весь чек в ваш главный день.',
+        desc: 'Дарим скидку 15% на весь заказ в честь Дня Рождения.',
         rules: [
-          'Скидка действует 3 дня до даты, в день рождения и 3 дня после (целых 7 дней праздника!).',
-          'Для активации скидки предъявите паспорт, водительское удостоверение или свидетельство о рождении курьеру.',
-          'Не суммируется с другими специальными акционными купонами.'
+          'Действует 3 дня до, в день рождения и 3 дня после.',
+          'Необходимо предъявить документ курьеру или при самовывозе.',
+          'Не суммируется с другими акционными купонами.'
         ]
       }
     };
 
     function openStoryModal(key) {
-      if (key === 'deliveryInfo') {
-        navigateTo('delivery');
-        return;
-      }
+      if (key === 'deliveryInfo') { navigateTo('delivery'); return; }
       const data = PROMO_DATA[key];
       if (!data) return;
 
-      const catEl = document.getElementById('promoModalCategory');
-      const titleEl = document.getElementById('promoModalTitle');
-      const condEl = document.getElementById('promoModalCondition');
-      const descEl = document.getElementById('promoModalDesc');
-      const rulesEl = document.getElementById('promoModalRules');
-
-      if (catEl) catEl.textContent = data.badge;
-      if (titleEl) titleEl.textContent = data.title;
-      if (condEl) condEl.textContent = data.condition;
-      if (descEl) descEl.textContent = data.desc;
-      if (rulesEl) rulesEl.innerHTML = data.rules.map(r => `<li>${r}</li>`).join('');
-
-      const modal = document.getElementById('promoDetailsModal');
-      if (modal) modal.classList.remove('hidden');
+      document.getElementById('promoModalCategory').textContent = data.badge;
+      document.getElementById('promoModalTitle').textContent = data.title;
+      document.getElementById('promoModalCondition').textContent = data.condition;
+      document.getElementById('promoModalDesc').textContent = data.desc;
+      document.getElementById('promoModalRules').innerHTML = data.rules.map(r => `<li>${r}</li>`).join('');
+      document.getElementById('promoDetailsModal').classList.remove('hidden');
     }
 
     function closePromoModal() {
-      const modal = document.getElementById('promoDetailsModal');
-      if (modal) modal.classList.add('hidden');
+      document.getElementById('promoDetailsModal').classList.add('hidden');
     }
 
-    // (Original paper scans removed)
-
-    // --- 9. TOAST NOTIFICATIONS ---
     function showToast(text, type = 'info') {
       const container = document.getElementById('toastContainer');
       if (!container) return;
 
       const toast = document.createElement('div');
-      toast.className = `px-4 py-2.5 rounded-xl shadow-lg text-xs font-semibold text-white flex items-center gap-2 transition-all transform translate-y-2 opacity-0 ${type === 'success' ? 'bg-emerald-600' : type === 'error' ? 'bg-brand-red' : 'bg-slate-800'}`;
-      toast.innerHTML = `<span>${type === 'success' ? '✓' : type === 'error' ? '✕' : 'ℹ'}</span> <span>${text}</span>`;
+      toast.className = `px-4 py-2.5 rounded-full shadow-md text-xs font-semibold transition-all duration-200 translate-y-1 opacity-0 ${
+        type === 'success' ? 'bg-ink text-white' :
+        type === 'error' ? 'bg-accent text-white' :
+        'bg-white text-ink border border-gray-200'
+      }`;
+      toast.textContent = text;
       container.appendChild(toast);
 
-      setTimeout(() => {
-        toast.classList.remove('translate-y-2', 'opacity-0');
-      }, 10);
+      requestAnimationFrame(() => toast.classList.remove('translate-y-1', 'opacity-0'));
 
       setTimeout(() => {
-        toast.classList.add('opacity-0', '-translate-y-2');
-        setTimeout(() => toast.remove(), 300);
-      }, 2500);
+        toast.classList.add('opacity-0', '-translate-y-1');
+        setTimeout(() => toast.remove(), 200);
+      }, 2200);
     }
 
-    // --- 10. APP INITIALIZATION ---
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeBranchModal();
+        closeProductModal();
+        closePromoModal();
+        closeNavSheet();
+        cart.closeDrawer();
+      }
+    });
+
     window.addEventListener('DOMContentLoaded', () => {
       applyBranchToUI();
       renderProducts();
       cart.updateUI();
+      setHeaderDeliveryMode(cart.orderType);
 
-      // Check initial hash route (e.g. #/menu, #/delivery)
       const hash = window.location.hash.replace('#/', '');
       if (hash && ['home', 'menu', 'delivery', 'promos', 'contacts'].includes(hash)) {
         navigateTo(hash);
@@ -2610,6 +1917,5 @@
       }
     });
   </script>
-
 </body>
 </html>
